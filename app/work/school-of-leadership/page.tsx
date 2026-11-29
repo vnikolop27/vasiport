@@ -332,6 +332,25 @@ export default function SchoolOfLeadership() {
             </p>
           </div>
           <div className="wide">
+            <figure className="scroll-video">
+              <div className="shot">
+                <video
+                  src="/work/sol/home-scroll.mp4"
+                  poster="/work/sol/home-scroll-poster.webp"
+                  width={1200}
+                  height={720}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  aria-label="Scrolling through the pilot homepage from the hero, past pathway cards, impact numbers, testimonials and partners, ending on the Get in Touch form."
+                />
+              </div>
+              <figcaption className="mono">The pilot homepage · scroll-through, ending at Get in Touch</figcaption>
+            </figure>
+          </div>
+          <div className="wide">
             <p className="body-note">
               The pilot’s closing form uses the same fields as my Get in Touch page, so a parent can reach SoL from the
               homepage without hunting for a contact link.
