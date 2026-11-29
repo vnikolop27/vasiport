@@ -475,51 +475,22 @@ export default function SchoolOfLeadership() {
                 </p>
                 <div className="kit">
                   <div className="kit-item kit-wide">
-                    <p className="mono kit-label">Topic dropdown · 9 variants</p>
-                    <div className="dd-row">
-                      <div className="dd-state">
-                        <div className="dd"><span className="ph-t">Select a topic</span><i /></div>
-                      </div>
-                      <div className="dd-state">
-                        <div className="dd open"><span className="ph-t">Select a topic</span><i /></div>
-                        <ul className="dd-menu">
-                          <li>Student Programs</li>
-                          <li className="hov">Parent Questions</li>
-                          <li>Partnerships &amp; Collaboration</li>
-                          <li>Volunteer Opportunities</li>
-                          <li>Events &amp; Workshops</li>
-                          <li>Other</li>
-                          <li>Feedback</li>
-                        </ul>
-                      </div>
-                      <div className="dd-state">
-                        <div className="dd"><span>Parent Questions</span><i /></div>
-                      </div>
+                    <p className="mono kit-label">Topic dropdown → “You are a…”</p>
+                    <div className="dd-compare">
+                      <figure>
+                        <img src="/work/sol/topic-menu.webp" alt="Topic dropdown open with seven categories: Student Programs, Parent Questions, Partnerships & Collaboration, Volunteer Opportunities, Events & Workshops, Other, Feedback." width={567} height={472} loading="lazy" />
+                        <figcaption className="mono">Explored · 7 topic categories</figcaption>
+                      </figure>
+                      <span className="ba-arrow" aria-hidden="true">→</span>
+                      <figure>
+                        <img src="/work/sol/youarea-field.webp" alt="Final form field labeled 'You are a…' on the cyan Get in Touch page." width={656} height={114} loading="lazy" />
+                        <figcaption className="mono">Shipped in the final form · one question</figcaption>
+                      </figure>
                     </div>
                     <p className="kit-note">
-                      Routes each message to the right person, so a parent’s question doesn’t land in the same pile as
-                      a sponsorship pitch.
+                      Seven topics asked people to sort their own message. The final form asks one thing they always
+                      know, who they are, and SoL routes it from there.
                     </p>
-                  </div>
-                  <div className="kit-item">
-                    <p className="mono kit-label">Impact card</p>
-                    <div className="impact-row">
-                      <div className="impact"><b>100+</b><span>Alumni across the globe</span></div>
-                      <div className="impact"><b>6</b><span>Countries reached</span></div>
-                    </div>
-                    <p className="kit-note">One card, any number. Built for the proof parents asked for, reusable anywhere SoL shows results.</p>
-                  </div>
-                  <div className="kit-item">
-                    <p className="mono kit-label">Calls to action · default / hover</p>
-                    <div className="cta-row">
-                      <span className="cta">Share your own story</span>
-                      <span className="cta hover">Share your own story →</span>
-                    </div>
-                    <div className="cta-row">
-                      <span className="cta2">Explore programs</span>
-                      <span className="cta2 hover">Explore programs →</span>
-                    </div>
-                    <p className="kit-note">The old site had too few next steps. These give every section one clear action.</p>
                   </div>
                 </div>
                 <figure style={{ marginTop: 20 }}>
