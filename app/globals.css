@@ -295,7 +295,6 @@ section.row > .wide{grid-column:1/-1;margin-top:28px}
 .obs.sticky figure:nth-child(3){background:#A8DEF5;transform:rotate(-.8deg)}
 .obs.sticky blockquote{font-size:16px}
 .obs.sticky figcaption{color:rgba(0,0,0,.55)}
-@media (prefers-reduced-motion:no-preference){.obs.sticky figure{transition:transform .2s}.obs.sticky figure:hover{transform:rotate(0) translateY(-3px)}}
 
 /* annotated pilot form */
 .body-note{max-width:760px;margin:0 0 18px auto;font-size:17px;line-height:1.55}
@@ -339,4 +338,5 @@ section.row > .wide{grid-column:1/-1;margin-top:28px}
 }
 /* sticky notes: curled bottom-left corner */
 .obs.sticky figure{position:relative}
-.obs.sticky figure::after{content:"";position:absolute;left:0;bottom:0;width:28px;height:28px;background:linear-gradient(45deg,var(--bg) 50%,rgba(0,0,0,.13) 50%,rgba(0,0,0,.05));border-top-right-radius:4px;box-shadow:2px -2px 4px -2px rgba(0,0,0,.18)}
+.obs.sticky figure::after{content:"";position:absolute;left:0;top:0;width:28px;height:28px;background:linear-gradient(135deg,var(--bg) 50%,rgba(0,0,0,.13) 50%,rgba(0,0,0,.05));border-bottom-right-radius:4px;box-shadow:2px 2px 4px -2px rgba(0,0,0,.18)}
+.scroll-video{margin:0 0 40px}.scroll-video video{display:block;width:100%;height:auto}.scroll-video figcaption{margin-top:10px;font-size:11px;color:var(--muted)}
