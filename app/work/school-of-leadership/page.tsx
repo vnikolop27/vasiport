@@ -517,9 +517,20 @@ export default function SchoolOfLeadership() {
                 </figure>
                 <figure style={{ marginTop: 20 }}>
                   <div className="shot inputs-frame">
-                    <img src="/work/sol/inputs-frame.webp" alt="Inputs component in Figma: a Message field with an (Optional) tag beside its properties panel, showing State, Size and a Show (Optional) toggle." width={1180} height={330} loading="lazy" />
+                    <video
+                      src="/work/sol/inputs-demo.mp4"
+                      poster="/work/sol/inputs-demo-poster.webp"
+                      width={1146}
+                      height={312}
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      preload="metadata"
+                      aria-label="Changing the Inputs component in Figma's properties panel: the field switches through Focused, Filled and Error states, then Small, Medium, Large and Dropdown sizes, and the Optional label toggles off."
+                    />
                   </div>
-                  <figcaption className="mono">Inputs component · State, Size and a Show (Optional) toggle</figcaption>
+                  <figcaption className="mono">Inputs component · switching State, Size and the Optional toggle</figcaption>
                 </figure>
               </li>
             </ol>
