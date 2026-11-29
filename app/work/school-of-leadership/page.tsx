@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Annotated, { type Note } from "@/components/Annotated";
 
 export const metadata: Metadata = {
   title: "School of Leadership",
@@ -55,30 +56,78 @@ const palette = [
 ];
 
 
-const pinsTop = [
-  { n: 1, x: 96.5, y: 2.4 },
-  { n: 2, x: 49.2, y: 2.4, a11y: true },
-  { n: 3, x: 13.5, y: 47.5 },
-  { n: 4, x: 83.5, y: 55.3, a11y: true },
-  { n: 5, x: 75.5, y: 69.4 },
-  { n: 6, x: 71.4, y: 85.3 },
+const WCAG = "Fails WCAG AA";
+const problemTop: Note[] = [
+  { side: "left", y: 16, ax: 53, ay: 2.4, tag: WCAG, text: "Active nav link: #2456DA on #000063 is 2.9:1. AA needs 4.5:1." },
+  { side: "left", y: 44, ax: 17, ay: 47.5, text: "The first call to action leads to more reading, not a next step. The mission never says who SoL is for." },
+  { side: "right", y: 16, ax: 92, ay: 2.4, text: "No “Apply” or “Partner with us” in the nav, and “Community” is vague." },
+  { side: "right", y: 47, ax: 84, ay: 55.3, tag: WCAG, text: "“DOING.” #5799E2 on #C3ECFD is 2.4:1, under even the 3:1 large-text minimum." },
+  { side: "right", y: 65, ax: 70, ay: 69.4, text: "“Learn more” on every section. The site invites exploring, never acting." },
+  { side: "right", y: 83, ax: 75, ay: 85.3, text: "Twelve partner logos and no numbers: no alumni count, no outcomes." },
 ];
-const pinsBottom = [
-  { n: 7, x: 40, y: 12.9, a11y: true },
-  { n: 8, x: 13, y: 33.8 },
-  { n: 8, x: 68.8, y: 71.5 },
-  { n: 8, x: 64.5, y: 89 },
+const problemBottom: Note[] = [
+  { side: "left", y: 22, ax: 40, ay: 12.9, tag: WCAG, text: "“HEART AND MIND.” #5798E3 on #E0FE90 is 2.7:1." },
+  { side: "left", y: 46, ax: 13, ay: 33.8, text: "Another “Learn more,” in another color." },
+  { side: "right", y: 62, ax: 68.8, ay: 71.5, text: "A peach pill for a different call to action." },
+  { side: "right", y: 84, ax: 64.5, ay: 89, text: "And a square gray Sign Up. Same job, three more looks." },
 ];
-const notes = [
-  { n: 1, t: "No “Apply” or “Partner with us” in the nav. “Community” is vague, and the partnership form is buried under it." },
-  { n: 2, t: "Active nav link: #2456DA on #000063 is 2.9:1. WCAG AA needs 4.5:1.", a11y: true },
-  { n: 3, t: "The first call to action leads to more reading, not a next step. The mission never says who SoL is for." },
-  { n: 4, t: "“DOING.” #5799E2 on #C3ECFD is 2.4:1, under even the 3:1 large-text minimum.", a11y: true },
-  { n: 5, t: "“Learn more” on every section. The site invites exploring, never acting." },
-  { n: 6, t: "Twelve partner logos and no numbers: no alumni count, no outcomes." },
-  { n: 7, t: "“HEART AND MIND.” #5798E3 on #E0FE90 is 2.7:1, another fail.", a11y: true },
-  { n: 8, t: "Three more button styles for the same kind of action, in the bottom half alone." },
+const aboutHero: Note[] = [
+  { side: "left", y: 30, ax: 21, ay: 23, text: "The mission in one line on the first screen: parents said they won’t scroll if it doesn’t land." },
+  { side: "right", y: 18, ax: 86.3, ay: 5, text: "“Partner with Us” stays in the nav on every page." },
+  { side: "right", y: 66, ax: 60, ay: 76, text: "A real moment from an SoL program, not stock imagery." },
 ];
+const aboutStory: Note[] = [
+  { side: "left", y: 28, ax: 9, ay: 30, text: "A three-line origin story: why SoL exists." },
+  { side: "left", y: 70, ax: 32, ay: 80.7, text: "A real group photo from the 2024 Impact Leaders Retreat in Bangkok." },
+  { side: "right", y: 46, ax: 92, ay: 48, text: "A numbered timeline: Bangkok to six countries at a glance." },
+];
+const aboutImpact: Note[] = [
+  { side: "right", y: 36, ax: 85, ay: 30, text: "The proof parents asked for, in numbers: alumni, mentors, partners and countries." },
+  { side: "left", y: 58, ax: 27.8, ay: 64, text: "One clear next step, using the pilot’s primary button." },
+];
+const gitVersions: { src: string; label: string; alt: string; mirror?: boolean; notes: Note[] }[] = [
+  {
+    src: "/work/sol/git-v1.webp",
+    label: "v1 · Generic form",
+    alt: "First version on cream: first and last name, email, phone number, message, and an orange Send Message button.",
+    notes: [
+      { side: "right", y: 28, ax: 84, ay: 32, text: "Name split into first and last: two fields where one would do." },
+      { side: "right", y: 46, ax: 84, ay: 40.8, text: "Asks for a phone number before anyone has said hello." },
+      { side: "right", y: 64, ax: 84, ay: 56.7, text: "Nothing says when, or whether, SoL will reply." },
+    ],
+  },
+  {
+    src: "/work/sol/git-v2.webp",
+    label: "v2 · Routed by topic",
+    alt: "Second version, maroon header on yellow: name, email, phone with +66 code, a Topic dropdown and a message box.",
+    notes: [
+      { side: "right", y: 36, ax: 82, ay: 50.5, text: "Adds a +66 code for Thai numbers, but still asks for a phone up front." },
+      { side: "right", y: 55, ax: 82, ay: 59.3, text: "New: a Topic dropdown sends each message to the right person." },
+      { side: "right", y: 74, ax: 82, ay: 73, text: "Still nothing about when SoL will reply." },
+    ],
+  },
+  {
+    src: "/work/sol/git-v3.webp",
+    label: "v3 · Expectations set first",
+    mirror: true,
+    alt: "Third version on lavender: a yellow 'Before you get in touch, please be advised' box beside a form with confirm email and a Topic dropdown.",
+    notes: [
+      { side: "left", y: 30, ax: 49.3, ay: 40.5, text: "Confirm email catches typos that would lose the reply." },
+      { side: "left", y: 58, ax: 11.5, ay: 52, text: "Says up front what SoL can’t respond to, so nobody waits on a reply that won’t come." },
+    ],
+  },
+  {
+    src: "/work/sol/git-v4.webp",
+    label: "v4 · Email first, form as backup",
+    alt: "Final version on cyan (#99D9F7): 'Via email' with the address in a copy button, then 'Or enquiry' with name, email, 'You are a…', message and Submit.",
+    notes: [
+      { side: "right", y: 36, ax: 64, ay: 40, text: "Email comes first, one click to copy: the direct channel parents asked for." },
+      { side: "right", y: 55, ax: 65.8, ay: 54.2, text: "Promises a reply, the worry that kept people from writing." },
+      { side: "right", y: 74, ax: 72, ay: 76.7, text: "“You are a…” replaces Topic: people say who they are, SoL routes it." },
+    ],
+  },
+];
+
 const fails = [
   { label: "Active nav link", fg: "#2456DA", bg: "#000063", ratio: "2.9:1", need: "4.5:1", text: "Home" },
   { label: "Section heading", fg: "#5799E2", bg: "#C3ECFD", ratio: "2.4:1", need: "3:1", text: "DOING." },
@@ -166,29 +215,28 @@ export default function SchoolOfLeadership() {
             </p>
           </div>
           <div className="wide">
-            <div className="annot">
-              <div className="annot-img">
-                <img src="/work/sol/old-home-top.webp" alt="Old SoL homepage, top half: navy nav, hero photo, mission statement, Learn by Doing band, partner logos." width={1400} height={1619} loading="lazy" />
-                {pinsTop.map((p) => (
-                  <span key={`t${p.n}`} className={`pin${p.a11y ? " a11y" : ""}`} style={{ left: `${p.x}%`, top: `${p.y}%` }}>{p.n}</span>
-                ))}
-              </div>
-              <div className="annot-img">
-                <img src="/work/sol/old-home-bottom.webp" alt="Old SoL homepage, bottom half: Every journey band on lime, testimonial, community sign-up and footer." width={1400} height={1165} loading="lazy" />
-                {pinsBottom.map((p, i) => (
-                  <span key={`b${i}`} className={`pin${p.a11y ? " a11y" : ""}`} style={{ left: `${p.x}%`, top: `${p.y}%` }}>{p.n}</span>
-                ))}
-              </div>
-            </div>
-            <ol className="annot-notes">
-              {notes.map((n) => (
-                <li key={n.n} className={n.a11y ? "a11y" : ""}>
-                  <span className={`pin static${n.a11y ? " a11y" : ""}`}>{n.n}</span>
-                  <p>{n.t}</p>
-                </li>
-              ))}
-            </ol>
-            <p className="mono annot-key"><span className="pin static a11y">!</span> Red: fails WCAG 2.2 contrast</p>
+            <Annotated
+              src="/work/sol/old-home-top.webp"
+              alt="Old SoL homepage, top half: navy nav, hero photo, mission statement, Learn by Doing band, partner logos."
+              w={1400}
+              h={1619}
+              ratio={1.25}
+              imgLeft={28}
+              imgWidth={44}
+              notes={problemTop}
+              label="Old homepage · top"
+            />
+            <Annotated
+              src="/work/sol/old-home-bottom.webp"
+              alt="Old SoL homepage, bottom half: Every journey band on lime, testimonial, community sign-up and footer."
+              w={1400}
+              h={1165}
+              ratio={1.6}
+              imgLeft={25}
+              imgWidth={50}
+              notes={problemBottom}
+              label="Old homepage · bottom"
+            />
 
             <div className="stats3">
               <div><b>2.4:1</b><span>Lowest contrast we measured. AA needs 4.5:1 for text, 3:1 for large text.</span></div>
@@ -282,12 +330,6 @@ export default function SchoolOfLeadership() {
               Patterns the pilot repeated became components with documented states. Those components then carried
               over to the rest of the site, including my About us and Get in Touch pages.
             </p>
-            <figure style={{ marginTop: 24 }}>
-              <div className="shot scroller" tabIndex={0}>
-                <img src="/work/sol/new-home-full.webp" alt="The pilot homepage: blue hero, three pathway cards, who we are, impact numbers on cyan, testimonials, partner logos, stories, and a get-in-touch form." width={1200} height={4958} loading="lazy" />
-              </div>
-              <figcaption className="mono">The pilot · new homepage · scroll inside</figcaption>
-            </figure>
           </div>
           <div className="wide">
             <p className="body-note">
@@ -308,7 +350,7 @@ export default function SchoolOfLeadership() {
                 <div className="aform-red" style={{ top: "46.2%" }}><b>24</b></div>
                 <div className="aform-red" style={{ top: "84.3%", left: "45.6%" }}><b>56</b></div>
               </div>
-              <figcaption className="mono">One form for every audience: students, parents, schools and partners · spacing in px</figcaption>
+              <figcaption className="mono">One form for every audience: students, parents, schools and partners</figcaption>
             </figure>
           </div>
         </section>
@@ -343,7 +385,7 @@ export default function SchoolOfLeadership() {
             <p>Our team’s usability sessions on the existing site kept hitting the same wall: getting in touch.</p>
             <div className="obs sticky">
               <figure>
-                <blockquote>Asked to reach out, she found a form asking for personal details with no reply time, and said she’d rather email or WhatsApp.</blockquote>
+                <blockquote>“I’d rather email or use WhatsApp.”</blockquote>
                 <figcaption className="mono">Parent of a high schooler · my session</figcaption>
               </figure>
               <figure>
@@ -373,18 +415,9 @@ export default function SchoolOfLeadership() {
                   Bangkok to six countries, real photos instead of stock imagery, the people behind SoL, and the proof that
                   was missing before (alumni, mentors, partners and countries) on the cyan SOL Collective band.
                 </p>
-                <figure>
-                  <div className="shot scroller" tabIndex={0}>
-                    <img
-                      src="/work/sol/about-full.webp"
-                      alt="The full About us page: mission hero, origin story with timeline, values, team, the SOL Collective stats on cyan, who we work with, a closing call to action and footer."
-                      width={1200}
-                      height={5135}
-                      loading="lazy"
-                    />
-                  </div>
-                  <figcaption className="mono">The full About us page · scroll inside</figcaption>
-                </figure>
+                <Annotated src="/work/sol/about-hero-sec.webp" alt="About us hero: navigation with Partner with Us, the mission headline on blue, and a photo of a student writing on an SOL card." w={1200} h={712} ratio={2} imgLeft={21} imgWidth={58} notes={aboutHero} label="About us · hero" />
+                <Annotated src="/work/sol/about-story-sec.webp" alt="Where we started: origin story, a group photo from the Impact Leaders Retreat Bangkok 2024, and a numbered timeline." w={1200} h={869} ratio={1.9} imgLeft={22} imgWidth={56} notes={aboutStory} label="About us · our story" />
+                <Annotated src="/work/sol/about-impact-sec.webp" alt="The SOL Collective on cyan: 100+ alumni, 40+ mentors and instructors, 40+ partner organizations, 6 countries, and a Learn More button." w={1200} h={520} ratio={2.3} imgLeft={21} imgWidth={58} notes={aboutImpact} label="About us · the SOL Collective" />
               </li>
               <li>
                 <div className="step-head">
@@ -392,42 +425,24 @@ export default function SchoolOfLeadership() {
                   <h3>Turned Get in Touch from a blank box into a clear path.</h3>
                 </div>
                 <p>
-                  The first version was a generic form. The next added a topic so messages reach the right person,
-                  then a notice setting expectations. The final version answers the parent directly: the email address
-                  comes first, one click to copy, and the form becomes a short backup that promises a reply.
+                  Four versions. v1 was a generic form. v2 added a topic so messages reach the right person, and v3 a notice
+                  setting expectations. v4 answers the parent directly: the email address comes first, one click to copy,
+                  and the form becomes a short backup that promises a reply.
                 </p>
-                <div className="versions">
-                  <figure>
-                    <div className="shot">
-                      <img src="/work/sol/git-v1.webp" alt="First version: plain name, email, phone and message form." width={900} height={625} loading="lazy" />
-                    </div>
-                    <figcaption className="mono">v1 · Generic form</figcaption>
-                  </figure>
-                  <figure>
-                    <div className="shot">
-                      <img src="/work/sol/git-v2.webp" alt="Second version: adds a Topic dropdown and a +66 country code." width={900} height={822} loading="lazy" />
-                    </div>
-                    <figcaption className="mono">v2 · Routed by topic</figcaption>
-                  </figure>
-                  <figure>
-                    <div className="shot">
-                      <img src="/work/sol/git-v3.webp" alt="Third version: a 'Before you get in touch, please be advised' box listing requests SoL can't respond to, next to the form." width={900} height={777} loading="lazy" />
-                    </div>
-                    <figcaption className="mono">v3 · Expectations set first</figcaption>
-                  </figure>
-                </div>
-                <figure style={{ marginTop: 20 }}>
-                  <div className="shot">
-                    <img
-                      src="/work/sol/git-final.webp"
-                      alt="Final Get in Touch page on a cyan (#99D9F7) panel: 'Via email' with the address in a copy button, then 'Or enquiry' with name, email, 'You are a…' and message fields and a Submit button."
-                      width={1100}
-                      height={1144}
-                      loading="lazy"
-                    />
-                  </div>
-                  <figcaption className="mono">Final · Email first, form as backup · #99D9F7</figcaption>
-                </figure>
+                {gitVersions.map((v) => (
+                  <Annotated
+                    key={v.label}
+                    src={v.src}
+                    alt={v.alt}
+                    w={900}
+                    h={938}
+                    ratio={1.6}
+                    imgLeft={v.mirror ? 50 : 6}
+                    imgWidth={44}
+                    notes={v.notes}
+                    label={v.label}
+                  />
+                ))}
               </li>
               <li>
                 <div className="step-head">
@@ -445,7 +460,6 @@ export default function SchoolOfLeadership() {
                     <div className="dd-row">
                       <div className="dd-state">
                         <div className="dd"><span className="ph-t">Select a topic</span><i /></div>
-                        <span className="mono">Empty</span>
                       </div>
                       <div className="dd-state">
                         <div className="dd open"><span className="ph-t">Select a topic</span><i /></div>
@@ -458,11 +472,9 @@ export default function SchoolOfLeadership() {
                           <li>Other</li>
                           <li>Feedback</li>
                         </ul>
-                        <span className="mono">Open</span>
                       </div>
                       <div className="dd-state">
                         <div className="dd"><span>Parent Questions</span><i /></div>
-                        <span className="mono">Selected · one per topic</span>
                       </div>
                     </div>
                     <p className="kit-note">
@@ -490,13 +502,6 @@ export default function SchoolOfLeadership() {
                     </div>
                     <p className="kit-note">The old site had too few next steps. These give every section one clear action.</p>
                   </div>
-                  <div className="kit-item kit-wide">
-                    <p className="mono kit-label">Expectation notice</p>
-                    <div className="notice">
-                      <b>Before you get in touch, please be advised</b>
-                      <span>Tells people what SoL can and can’t respond to, before they write.</span>
-                    </div>
-                  </div>
                 </div>
                 <figure style={{ marginTop: 20 }}>
                   <div className="shot palette">
@@ -510,13 +515,12 @@ export default function SchoolOfLeadership() {
                   </div>
                   <figcaption className="mono">Palette the components use, decided as a team</figcaption>
                 </figure>
-                <p style={{ marginTop: 18 }}>
-                  For how the full system came together, see{" "}
-                  <a href="https://www.harshitadandu.com/soldesignsystem" target="_blank" rel="noreferrer">
-                    Harshita Dandu’s design system case study
-                  </a>
-                  .
-                </p>
+                <figure style={{ marginTop: 20 }}>
+                  <div className="shot inputs-frame">
+                    <img src="/work/sol/inputs-frame.webp" alt="Inputs component in Figma: a Message field with an (Optional) tag beside its properties panel, showing State, Size and a Show (Optional) toggle." width={1180} height={330} loading="lazy" />
+                  </div>
+                  <figcaption className="mono">Inputs component · State, Size and a Show (Optional) toggle</figcaption>
+                </figure>
               </li>
             </ol>
           </div>
