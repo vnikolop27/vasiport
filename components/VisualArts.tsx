@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 // "Visual Arts" in the homepage intro. On hover (or keyboard focus) each letter
 // turns into a dripping-paint glyph in a different paint color, and the cursor
@@ -12,8 +12,24 @@ const PAINTS = ["#2F5BEA", "#E2412F", "#F2B705", "#1F9D6B", "#C2408F", "#F0742E"
 const TILT = [-8, 6, -4, 9, -6, 0, 5, -9, 7, -3, 8];
 const LIFT = [-2, 3, -1, 2, -3, 0, 1, -2, 3, -1, 2];
 
+const STAGGER = 45; // ms between letters
+const HOLD = 2600; // ms the painted word stays after the last letter lands
+
 export default function VisualArts() {
   const ref = useRef<HTMLSpanElement>(null);
+  const [on, setOn] = useState(false);
+  const timer = useRef<number | null>(null);
+
+  const paint = () => {
+    if (on) return; // already painted: let it finish its hold
+    setOn(true);
+    const letters = WORD.replace(" ", "").length;
+    if (timer.current) window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => setOn(false), letters * STAGGER + 400 + HOLD);
+  };
+  useEffect(() => () => {
+    if (timer.current) window.clearTimeout(timer.current);
+  }, []);
 
   useEffect(() => {
     const el = ref.current;
@@ -32,12 +48,13 @@ export default function VisualArts() {
     return () => ro.disconnect();
   }, []);
 
-  let paint = 0;
+  let pi = 0;
+  const n = WORD.length;
   return (
-    <span ref={ref} className="va" tabIndex={0} aria-label={WORD}>
+    <span ref={ref} className={`va${on ? " on" : ""}`} tabIndex={0} aria-label={WORD} onMouseEnter={paint} onFocus={paint} onTouchStart={paint}>
       {WORD.split("").map((ch, i) => {
         if (ch === " ") return <span key={i} className="va-sp" aria-hidden="true"> </span>;
-        const c = PAINTS[paint++ % PAINTS.length];
+        const c = PAINTS[pi++ % PAINTS.length];
         return (
           <span
             key={i}
@@ -48,7 +65,8 @@ export default function VisualArts() {
                 "--c": c,
                 "--r": `${TILT[i]}deg`,
                 "--y": `${LIFT[i]}px`,
-                "--d": `${i * 28}ms`,
+                "--d": `${i * STAGGER}ms`,
+                "--dr": `${(n - 1 - i) * STAGGER}ms`,
               } as React.CSSProperties
             }
           >
