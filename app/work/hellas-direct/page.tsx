@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
   title: "Hellas Direct",
@@ -45,11 +46,11 @@ export default function HellasDirect() {
         <p>The top menu only listed products: Car, Motorcycle, Home, wallet+. Everything customers come back for after buying, like claims, FlexiPay instalments, Fast Track, partner garages and payment help, was in the footer.</p>
         <figure>
           <div className="shot"><img src="/work/hellas/before-nav.webp" alt="Old Hellas Direct header: Help center and Claims in a top bar; main menu Car, Motorcycle, Home, wallet+." width="1240" height="130" /></div>
-          <figcaption className="mono">Header, June 2025</figcaption>
+          <figcaption className="cap">Header, June 2025</figcaption>
         </figure>
         <figure style={{marginTop:20}}>
           <div className="shot site-footer" role="img" aria-label="Old footer columns: Car, Motorcycle, Home, Wallet+, Services and Info."><div><h4>Car</h4><ul><li>Insurance</li><li>Covers</li><li>Partner garages</li><li>Policy terms</li><li>FAQs</li><li>Refer a friend</li></ul><h4 style={{ marginTop: 14 }}>Motorcycle</h4><ul><li>Insurance</li><li>Covers</li><li>Partner garages</li><li>Policy terms</li><li>FAQs</li></ul></div><div><h4>Home</h4><ul><li>Insurance</li><li>Covers</li><li>Policy terms</li><li>FAQs</li><li>ENFIA</li></ul><h4 style={{ marginTop: 14 }}>Wallet+</h4><ul><li>Financing</li><li>Partner garages</li><li>FAQs</li></ul></div><div className="hot"><h4>Services</h4><ul><li>Vehicle claims</li><li>Home claims</li><li>Offers &amp; Partnerships</li><li>Fast Track</li><li>FlexiPay</li><li>Payment methods</li><li>Contact details</li><li>Help Center</li></ul></div><div><h4>Info</h4><ul><li>About us</li><li>SFC Reports</li><li>Careers</li><li>Safe Roads Project</li><li>News</li><li>Blog</li></ul></div></div>
-          <figcaption className="mono">Footer, June 2025: services only lived here</figcaption>
+          <figcaption className="cap">Footer, June 2025: services only lived here</figcaption>
         </figure>
       </div>
     </section>
@@ -82,7 +83,7 @@ export default function HellasDirect() {
             <p>Insurance for buying cover. Services for managing it. Info for getting help.</p>
             <figure>
               <div className="shot pad"><div className="proposed-menu" role="img" aria-label="Proposed menu: Insurance, Info and Services groups."><div><h4>Insurance</h4><ul><li>Home</li><li>Car</li><li>Motorcycle</li><li>Trailer</li></ul></div><div><h4>Info</h4><ul><li>Partner Garages</li><li>ENFIA</li><li>Help Center</li><li>Payment Methods</li></ul></div><div><h4>Services</h4><ul><li>Flexipay</li><li>Fast Track</li><li>Offers &amp; Partnerships</li><li>Refer a friend</li></ul></div></div></div>
-              <figcaption className="mono">Proposed menu</figcaption>
+              <figcaption className="cap">Proposed menu</figcaption>
             </figure>
           </li>
           <li>
@@ -98,7 +99,7 @@ export default function HellasDirect() {
                   <span>About us</span>
                 </nav>
               </div>
-              <figcaption className="mono">Proposed header</figcaption>
+              <figcaption className="cap">Proposed header</figcaption>
             </figure>
           </li>
         </ol>
@@ -157,6 +158,7 @@ export default function HellasDirect() {
         </div>
       </main>
       <Footer connect={false} />
+      <Reveal />
     </div>
   );
 }
