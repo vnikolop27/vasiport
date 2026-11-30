@@ -385,9 +385,8 @@ section.row > .wide{grid-column:1/-1;margin-top:28px}
 .paintings{margin:96px 0 72px}
 
 /* logo tracing */
-.logo-path{stroke-dasharray:1;stroke-dashoffset:0;animation:logo-trace 1.6s cubic-bezier(.6,.05,.3,1) .15s both}
-.logo:hover .logo-path,.logo:focus-visible .logo-path{animation:logo-retrace 1.2s cubic-bezier(.6,.05,.3,1) both}
+.logo-path{stroke-dasharray:1;stroke-dashoffset:1;transition:opacity .25s;opacity:0}
+.logo:hover .logo-path,.logo:focus-visible .logo-path{opacity:1;animation:logo-trace 1.2s cubic-bezier(.6,.05,.3,1) both}
 @keyframes logo-trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@keyframes logo-retrace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion:reduce){.logo-path,.logo:hover .logo-path{animation:none}}
+@media (prefers-reduced-motion:reduce){.logo:hover .logo-path,.logo:focus-visible .logo-path{animation:none;stroke-dashoffset:0}}
 .logo svg{overflow:visible}
