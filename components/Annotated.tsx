@@ -83,7 +83,7 @@ export default function Annotated({ src, alt, w, h, ratio, imgLeft, imgWidth, no
           </div>
         ))}
       </div>
-      {caption && <figcaption className="mono">{caption}</figcaption>}
+      {caption && <figcaption className="cap">{caption}</figcaption>}
     </figure>
   );
 }

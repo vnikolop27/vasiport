@@ -350,3 +350,4 @@ section.row > .wide{grid-column:1/-1;margin-top:28px}
 .mid-versions figcaption{margin-top:8px;font-size:10.5px;color:var(--muted)}
 .ann-tag{display:inline-block;margin-bottom:5px;background:#D92D20;color:#fff;border-radius:4px;padding:3px 7px;font:600 10px/1.2 'DM Mono',monospace;letter-spacing:.04em;text-transform:uppercase}
 @media(max-width:900px){.ann-note.left{align-items:flex-start}}
+.cs figcaption.cap{font-family:'Instrument Sans',sans-serif;font-size:13px;line-height:1.45;color:var(--muted);text-transform:none;letter-spacing:0;margin-top:10px}

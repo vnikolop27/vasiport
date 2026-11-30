@@ -216,7 +216,7 @@ export default function SchoolOfLeadership() {
               <div className="shot">
                 <img src="/work/sol/pilot-scoring.webp" alt="System pilot scoring table: five pages scored on six criteria; the homepage averages 7.8, the highest." width={1764} height={1066} loading="lazy" />
               </div>
-              <figcaption className="mono">The pilot vote · each page scored 1–10 on six criteria</figcaption>
+              <figcaption className="cap">The pilot vote · each page scored 1–10 on six criteria</figcaption>
             </figure>
           </div>
         </section>
@@ -275,12 +275,12 @@ export default function SchoolOfLeadership() {
                     <div className="dd-compare">
                       <figure>
                         <img src="/work/sol/topic-menu.webp" alt="Topic dropdown open with seven categories: Student Programs, Parent Questions, Partnerships & Collaboration, Volunteer Opportunities, Events & Workshops, Other, Feedback." width={567} height={472} loading="lazy" />
-                        <figcaption className="mono">Explored · 7 topic categories</figcaption>
+                        <figcaption className="cap">Explored · 7 topic categories</figcaption>
                       </figure>
                       <span className="ba-arrow" aria-hidden="true">→</span>
                       <figure>
                         <img src="/work/sol/youarea-field.webp" alt="Final form field labeled 'You are a…' on the cyan Get in Touch page." width={656} height={114} loading="lazy" />
-                        <figcaption className="mono">Shipped in the final form · one question</figcaption>
+                        <figcaption className="cap">Shipped in the final form · one question</figcaption>
                       </figure>
                     </div>
                     <p className="kit-note">
@@ -304,7 +304,7 @@ export default function SchoolOfLeadership() {
                       aria-label="Changing the Inputs component in Figma's properties panel: the field switches through Focused, Filled and Error states, then Small, Medium, Large and Dropdown sizes, and the Optional label toggles off."
                     />
                   </div>
-                  <figcaption className="mono">Inputs component · switching State, Size and the Optional toggle</figcaption>
+                  <figcaption className="cap">Inputs component · switching State, Size and the Optional toggle</figcaption>
                 </figure>
               </li>
             </ol>
@@ -320,7 +320,7 @@ export default function SchoolOfLeadership() {
               <div className="shot scroller" tabIndex={0} aria-label="Final homepage, scrollable">
                 <img src="/work/sol/new-home-full.webp" alt="The final homepage: blue hero, pathway cards, who we are, impact numbers on cyan, testimonials, partner logos, stories, and the Get in Touch form at the end." width={1200} height={4958} loading="lazy" />
               </div>
-              <figcaption className="mono">Homepage · scroll inside, down to Get in Touch</figcaption>
+              <figcaption className="cap">Homepage · scroll inside, down to Get in Touch</figcaption>
             </figure>
           </div>
         </section>
@@ -328,15 +328,20 @@ export default function SchoolOfLeadership() {
         <section className="row">
           <p className="mono">Reflection</p>
           <div className="body">
-            <h2>A contact page is a promise.</h2>
+            <h2>Trust lives in the details.</h2>
             <p>
-              v1 to v3 each added something: a topic, a country code, a notice. v4 worked by taking the parent at her
-              word: put the email first, make the form the backup, and say a reply is coming. The best fix came from
-              removing a step, not adding one.
+              One interview changed what I designed. The parent didn’t need more information about SoL; she needed proof
+              that it’s real and a direct way to reach a person. That shaped both pages, from the numbers on About us to
+              putting the email ahead of the form.
             </p>
             <p>
-              Next, I’d test v4 against v1 with parents before handoff, and track how many people copy the email versus
-              send the form.
+              Working inside a team system taught me to design in parts. Piloting on the homepage first gave my pages
+              shared building blocks, and turning my own pieces into components with states meant the team could reuse
+              them instead of redrawing them.
+            </p>
+            <p>
+              Next, I’d test both pages with parents: can they find how to reach SoL, and does About us make them trust
+              it more?
             </p>
           </div>
         </section>
