@@ -345,3 +345,6 @@ section.row > .wide{grid-column:1/-1;margin-top:28px}
 .dd-compare img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #d9d6d1;background:#fff}
 .dd-compare figcaption{margin-top:8px;font-size:10.5px;color:var(--muted)}
 @media(max-width:760px){.dd-compare{grid-template-columns:1fr}.dd-compare .ba-arrow{transform:rotate(90deg);justify-self:center}}
+.mid-versions{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 24px;max-width:560px}
+.mid-versions figure{margin:0}.mid-versions img{display:block;width:100%;height:auto}
+.mid-versions figcaption{margin-top:8px;font-size:10.5px;color:var(--muted)}
