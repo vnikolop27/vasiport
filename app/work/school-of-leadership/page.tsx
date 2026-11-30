@@ -312,9 +312,10 @@ export default function SchoolOfLeadership() {
         </section>
 
         <section className="row">
-          <p className="mono">Final</p>
+          <p className="mono">Outcome</p>
           <div className="body">
             <h2>Final design</h2>
+            <p>The redesigned homepage, from the new hero down to the Get in Touch form at the end.</p>
             <figure style={{ marginTop: 8 }}>
               <div className="shot scroller" tabIndex={0} aria-label="Final homepage, scrollable">
                 <img src="/work/sol/new-home-full.webp" alt="The final homepage: blue hero, pathway cards, who we are, impact numbers on cyan, testimonials, partner logos, stories, and the Get in Touch form at the end." width={1200} height={4958} loading="lazy" />
@@ -325,12 +326,17 @@ export default function SchoolOfLeadership() {
         </section>
 
         <section className="row">
-          <p className="mono">Next</p>
+          <p className="mono">Reflection</p>
           <div className="body">
-            <h2>What I’d measure next.</h2>
+            <h2>A contact page is a promise.</h2>
             <p>
-              How many people who start the Get in Touch form finish it, and how many copy the email instead. And whether
-              About us visitors go on to explore programs, which would show the page is building trust.
+              v1 to v3 each added something: a topic, a country code, a notice. v4 worked by taking the parent at her
+              word: put the email first, make the form the backup, and say a reply is coming. The best fix came from
+              removing a step, not adding one.
+            </p>
+            <p>
+              Next, I’d test v4 against v1 with parents before handoff, and track how many people copy the email versus
+              send the form.
             </p>
           </div>
         </section>
