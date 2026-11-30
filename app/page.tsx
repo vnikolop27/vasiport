@@ -1,3 +1,4 @@
+import VisualArts from "@/components/VisualArts";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -65,7 +66,7 @@ export default function Home() {
       <main>
         <div className="intro-row">
           <h1 className="intro">
-            Vasili is a UX and Product Designer. With a background in Visual Arts he learned to look beyond the
+            Vasili is a UX and Product Designer. With a background in <VisualArts /> he learned to look beyond the
             obvious, and pay attention to the details that shape digital experiences
           </h1>
           <span className="eyes" aria-hidden="true">

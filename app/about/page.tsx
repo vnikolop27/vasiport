@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import PaintingsCarousel from "@/components/PaintingsCarousel";
 
 export const metadata: Metadata = { title: "About" };
 
@@ -50,6 +51,13 @@ export default function About() {
             Consultant at Pratt Institute’s Center for Digital Experiences working directly with external partners.
           </p>
         </div>
+
+        <section className="paintings" aria-labelledby="paint-title">
+          <h2 className="mono" id="paint-title" style={{ margin: 0, fontWeight: 400 }}>
+            Paintings
+          </h2>
+          <PaintingsCarousel />
+        </section>
 
         <section className="table-row" aria-labelledby="xp-title">
           <h2 className="mono" id="xp-title" style={{ margin: 0, fontWeight: 400 }}>
