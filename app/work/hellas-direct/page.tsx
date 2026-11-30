@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
   title: "Hellas Direct",
@@ -157,6 +158,7 @@ export default function HellasDirect() {
         </div>
       </main>
       <Footer connect={false} />
+      <Reveal />
     </div>
   );
 }

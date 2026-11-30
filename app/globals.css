@@ -232,3 +232,8 @@ a.card:hover .frame-in img{transform:none}
 .pc-btn:hover:not(:disabled){background:#1a1a1a;color:#fff}
 .pc-btn:disabled{opacity:.3;cursor:default}
 @media(max-width:760px){.paintings{grid-template-columns:1fr;gap:14px;margin-top:48px}.pc-item{height:280px}}
+
+/* case study scroll-in */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.rv-in{opacity:1;transform:none}
+.paintings{margin:96px 0 72px}

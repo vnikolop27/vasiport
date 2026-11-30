@@ -52,13 +52,6 @@ export default function About() {
           </p>
         </div>
 
-        <section className="paintings" aria-labelledby="paint-title">
-          <h2 className="mono" id="paint-title" style={{ margin: 0, fontWeight: 400 }}>
-            Paintings
-          </h2>
-          <PaintingsCarousel />
-        </section>
-
         <section className="table-row" aria-labelledby="xp-title">
           <h2 className="mono" id="xp-title" style={{ margin: 0, fontWeight: 400 }}>
             Experience
@@ -72,8 +65,14 @@ export default function About() {
           </h2>
           <Rows rows={education} />
         </section>
+        <section className="paintings" aria-labelledby="paint-title">
+          <h2 className="mono" id="paint-title" style={{ margin: 0, fontWeight: 400 }}>
+            Paintings
+          </h2>
+          <PaintingsCarousel />
+        </section>
       </main>
-      <Footer />
+      <Footer connect={false} />
     </div>
   );
 }
