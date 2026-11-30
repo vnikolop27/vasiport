@@ -207,17 +207,16 @@ export default function SchoolOfLeadership() {
               </figure>
             </div>
             <h3 style={{ marginTop: 44 }}>System pilot</h3>
+            <p>
+              Instead of pitching a full design system up front, we reframed it as a vote: score five pages and pilot
+              the system on the highest-impact one. The approach follows Dan Mall’s design system pilot: start small,
+              prove value, then scale.
+            </p>
             <figure style={{ marginTop: 8 }}>
               <div className="shot">
                 <img src="/work/sol/pilot-scoring.webp" alt="System pilot scoring table: five pages scored on six criteria; the homepage averages 7.8, the highest." width={1764} height={1066} loading="lazy" />
               </div>
               <figcaption className="mono">The pilot vote · each page scored 1–10 on six criteria</figcaption>
-            </figure>
-            <figure style={{ marginTop: 20 }}>
-              <div className="shot scroller" tabIndex={0} aria-label="Pilot homepage, scrollable">
-                <img src="/work/sol/new-home-full.webp" alt="The pilot homepage: blue hero, pathway cards, who we are, impact numbers on cyan, testimonials, partner logos, stories, and the Get in Touch form at the end." width={1200} height={4958} loading="lazy" />
-              </div>
-              <figcaption className="mono">The pilot homepage · scroll inside, down to Get in Touch</figcaption>
             </figure>
           </div>
         </section>
@@ -309,6 +308,19 @@ export default function SchoolOfLeadership() {
                 </figure>
               </li>
             </ol>
+          </div>
+        </section>
+
+        <section className="row">
+          <p className="mono">Final</p>
+          <div className="body">
+            <h2>Final design</h2>
+            <figure style={{ marginTop: 8 }}>
+              <div className="shot scroller" tabIndex={0} aria-label="Final homepage, scrollable">
+                <img src="/work/sol/new-home-full.webp" alt="The final homepage: blue hero, pathway cards, who we are, impact numbers on cyan, testimonials, partner logos, stories, and the Get in Touch form at the end." width={1200} height={4958} loading="lazy" />
+              </div>
+              <figcaption className="mono">Homepage · scroll inside, down to Get in Touch</figcaption>
+            </figure>
           </div>
         </section>
 
