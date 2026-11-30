@@ -152,9 +152,10 @@ export default function HellasDirect() {
           <span>
             <span className="mono" style={{ color: "var(--muted)" }}>Next</span>
             <br />
-            <span className="t">ZOVU</span>
+            <Link className="t" href="/work/school-of-leadership" style={{ textDecoration: "none" }}>
+              School of Leadership →
+            </Link>
           </span>
-          <span className="status">In progress</span>
         </div>
       </main>
       <Footer connect={false} />
