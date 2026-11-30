@@ -206,6 +206,19 @@ export default function SchoolOfLeadership() {
                 <figcaption className="mono">Same director, wrap-up</figcaption>
               </figure>
             </div>
+            <h3 style={{ marginTop: 44 }}>System pilot</h3>
+            <figure style={{ marginTop: 8 }}>
+              <div className="shot">
+                <img src="/work/sol/pilot-scoring.webp" alt="System pilot scoring table: five pages scored on six criteria; the homepage averages 7.8, the highest." width={1764} height={1066} loading="lazy" />
+              </div>
+              <figcaption className="mono">The pilot vote · each page scored 1–10 on six criteria</figcaption>
+            </figure>
+            <figure style={{ marginTop: 20 }}>
+              <div className="shot scroller" tabIndex={0} aria-label="Pilot homepage, scrollable">
+                <img src="/work/sol/new-home-full.webp" alt="The pilot homepage: blue hero, pathway cards, who we are, impact numbers on cyan, testimonials, partner logos, stories, and the Get in Touch form at the end." width={1200} height={4958} loading="lazy" />
+              </div>
+              <figcaption className="mono">The pilot homepage · scroll inside, down to Get in Touch</figcaption>
+            </figure>
           </div>
         </section>
 
@@ -293,22 +306,6 @@ export default function SchoolOfLeadership() {
                     />
                   </div>
                   <figcaption className="mono">Inputs component · switching State, Size and the Optional toggle</figcaption>
-                </figure>
-                <p style={{ marginTop: 28 }}>
-                  These components plugged into the team’s design system, led by Harshita Dandu. The team piloted it on the
-                  homepage first, the page that shares the most parts with the rest of the site.
-                </p>
-                <figure style={{ marginTop: 8 }}>
-                  <div className="shot">
-                    <img src="/work/sol/pilot-scoring.webp" alt="System pilot scoring table: five pages scored on six criteria; the homepage averages 7.8, the highest." width={1764} height={1066} loading="lazy" />
-                  </div>
-                  <figcaption className="mono">The pilot vote · each page scored 1–10 on six criteria</figcaption>
-                </figure>
-                <figure style={{ marginTop: 20 }}>
-                  <div className="shot scroller" tabIndex={0} aria-label="Pilot homepage, scrollable">
-                    <img src="/work/sol/new-home-full.webp" alt="The pilot homepage: blue hero, pathway cards, who we are, impact numbers on cyan, testimonials, partner logos, stories, and the Get in Touch form at the end." width={1200} height={4958} loading="lazy" />
-                  </div>
-                  <figcaption className="mono">The pilot homepage · scroll inside, down to Get in Touch</figcaption>
                 </figure>
               </li>
             </ol>
