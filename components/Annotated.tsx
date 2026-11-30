@@ -78,10 +78,8 @@ export default function Annotated({ src, alt, w, h, ratio, imgLeft, imgWidth, no
                 : { left: `${rightStart}%`, width: `${98.5 - rightStart}%`, top: `${n.y}%` }
             }
           >
-            <p>
-              {n.tag && <em>{n.tag}</em>}
-              {n.text}
-            </p>
+            {n.tag && <span className="ann-tag">{n.tag}</span>}
+            <p>{n.text}</p>
           </div>
         ))}
       </div>
