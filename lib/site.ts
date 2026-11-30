@@ -1,3 +1,3 @@
-// Site-wide links. Update these two before sharing the site.
-export const LINKEDIN_URL = "https://www.linkedin.com/"; // TODO: your LinkedIn profile URL
-export const RESUME_URL = "/resume.pdf"; // TODO: add your resume as public/resume.pdf
+// Site-wide links.
+export const LINKEDIN_URL = "https://www.linkedin.com/in/vasilios-nikolopoulos";
+export const RESUME_URL = "https://drive.google.com/file/d/1RX5sZvQTlyWcsM6QqXzDAXn7fSt1Cn_c/view?usp=sharing";
