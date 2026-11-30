@@ -205,3 +205,4 @@ a.card:hover .frame-in img{transform:none}
   .proposed-menu{grid-template-columns:1fr;gap:20px}
   .proposed-header{flex-direction:column;align-items:flex-start;gap:14px}
 }
+.cs figcaption.cap{font-family:'Instrument Sans',sans-serif;font-size:13px;line-height:1.45;color:var(--muted);text-transform:none;letter-spacing:0;margin-top:10px}
