@@ -414,3 +414,12 @@ a.card:hover .thumb img.sol-field,a.card:focus-visible .thumb img.sol-field{opac
 .card:hover .zovu-bar span{animation:zovu-load 1.6s cubic-bezier(.45,.05,.3,1) forwards}
 @keyframes zovu-load{from{width:0}to{width:100%}}
 @media (prefers-reduced-motion:reduce){.card:hover .zovu-bar span{animation:none;width:100%}}
+
+/* homepage intro type-in */
+html.pre-type h1.intro{visibility:hidden}
+.intro .ti-c:not(.on){opacity:0}
+.ti-caret{display:inline-block;width:.06em;height:.95em;margin-left:.04em;vertical-align:-.08em;background:currentColor;animation:ti-blink .9s step-end infinite}
+.ti-caret.done{animation:ti-blink .9s step-end 2,ti-out .3s ease 1.8s forwards}
+@keyframes ti-blink{50%{opacity:0}}
+@keyframes ti-out{to{opacity:0}}
+.va-b{user-select:none;-webkit-user-select:none}
