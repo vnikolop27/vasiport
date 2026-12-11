@@ -10,7 +10,31 @@ function Card({ p, index }: { p: Project; index: number }) {
   const inner = (
     <>
       <div className="thumb" style={{ background: p.tint }}>
-        {p.peek ? (
+        {p.solThumb ? (
+          <>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="sol-logo" src="/work/thumbs/sol-logo.png" alt="" width={744} height={120} />
+            <span className="sol-shot">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/work/thumbs/sol-redesign.webp" alt="" width={1200} height={760} />
+            </span>
+            <span className="sol-input" aria-hidden="true">
+              <span className="sol-label">
+                Message <i>(Optional)</i>
+              </span>
+              <span className="sol-field">
+                <span className="sol-typed">
+                  {"Hello, SoL!".split("").map((ch, i) => (
+                    <span key={i} className="sol-ch" style={{ "--i": i } as React.CSSProperties}>
+                      {ch}
+                    </span>
+                  ))}
+                  <span className="sol-caret" />
+                </span>
+              </span>
+            </span>
+          </>
+        ) : p.peek ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             className="peek"

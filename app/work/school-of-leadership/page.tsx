@@ -116,16 +116,6 @@ export default function SchoolOfLeadership() {
           </div>
         </dl>
 
-        <figure style={{ marginTop: 40 }}>
-          <div className="shot">
-            <img
-              src="/work/sol/about-hero.webp"
-              alt="About us page hero: 'Our mission is to build the next generation of impact leaders' over a photo of a student writing on an SOL card."
-              width={1400}
-              height={749}
-            />
-          </div>
-        </figure>
 
         <section className="row">
           <p className="mono">Context</p>

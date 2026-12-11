@@ -18,7 +18,9 @@ export type Project = {
   // White frame coming in from the bottom right that grows on hover
   // (its top-left corner, in % of the Figma frame).
   frame?: { left: string; top: string; src?: string };
-  tint: string; // placeholder background
+  tint: string;
+  /** custom hover thumbnail (School of Leadership) */
+  solThumb?: boolean; // placeholder background
 };
 
 export const projects: Project[] = [
@@ -54,6 +56,7 @@ export const projects: Project[] = [
     subtitle: "Designing About and Get in Touch pages that help parents trust a new program",
     tags: ["User interviews", "UI design", "Design systems"],
     href: "/work/school-of-leadership",
-    tint: "#e3e7ee",
+    tint: "#000068",
+    solThumb: true,
   },
 ];
