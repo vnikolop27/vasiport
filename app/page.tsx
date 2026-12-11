@@ -18,22 +18,21 @@ function Card({ p, index }: { p: Project; index: number }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/work/thumbs/sol-redesign.webp" alt="" width={1200} height={760} />
             </span>
-            <span className="sol-input" aria-hidden="true">
-              <span className="sol-label">
-                Message <i>(Optional)</i>
-              </span>
-              <span className="sol-field">
-                <span className="sol-typed">
-                  {"Hello, SoL!".split("").map((ch, i) => (
-                    <span key={i} className="sol-ch" style={{ "--i": i } as React.CSSProperties}>
-                      {ch}
-                    </span>
-                  ))}
-                  <span className="sol-caret" />
-                </span>
-              </span>
-            </span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="sol-input" src="/work/thumbs/sol-input.webp" alt="" width={1502} height={352} />
           </>
+        ) : p.zovuThumb ? (
+          <span className="zovu-thumb" aria-hidden="true">
+            <svg className="zovu-mark" viewBox="0 0 69 80" fill="none">
+              <path
+                d="M41.2061 0.249261C41.9909 -0.354384 43.1258 0.206928 43.1249 1.19819L43.0998 30.3622C43.0998 30.4415 43.0914 30.5197 43.0761 30.5961L43.0664 35.8435L67.0813 17.3688C67.8659 16.7651 69.0008 17.3263 69 18.3175L68.975 47.4815C68.9746 47.8525 68.8024 48.2022 68.5087 48.4281L27.7941 79.7507C27.0093 80.3544 25.8742 79.7931 25.8751 78.8019L25.8951 55.3849L25.8631 44.2101L1.91873 62.631C1.13406 63.2347 -0.000841449 62.6735 4.68155e-07 61.6822L0.0249743 32.5182C0.0253953 32.1474 0.197567 31.7977 0.491256 31.5719L41.2061 0.249261Z"
+                fill="white"
+              />
+            </svg>
+            <span className="zovu-bar">
+              <span />
+            </span>
+          </span>
         ) : p.peek ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img

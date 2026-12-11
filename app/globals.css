@@ -391,23 +391,21 @@ section.row > .wide{grid-column:1/-1;margin-top:28px}
 @media (prefers-reduced-motion:reduce){.logo:hover .logo-path,.logo:focus-visible .logo-path{animation:none;stroke-dashoffset:0}}
 .logo svg{overflow:visible}
 
-/* School of Leadership card: frame narrows on hover, input component appears on the right */
-.thumb:has(.sol-shot){display:block;container-type:inline-size}
+/* School of Leadership card: the redesign shrinks as the frame narrows; the input component slides in */
+.thumb:has(.sol-shot){display:block}
 .thumb img.sol-logo{position:absolute;left:12.63%;top:8.13%;width:32.6%;height:auto;object-fit:initial;transform:none!important}
-.sol-shot{position:absolute;left:12.63%;top:35.41%;width:74.74%;height:64.59%;background:#fff;overflow:hidden;transition:width .55s cubic-bezier(.3,.7,.2,1)}
-.thumb .sol-shot img{position:absolute;left:0;top:0;width:auto;height:100%;max-width:none;object-fit:initial;transform:none!important}
-.sol-input{position:absolute;left:62.4%;top:43%;width:25%;display:flex;flex-direction:column;gap:1.2cqw;opacity:0;transform:translateX(3cqw);transition:opacity .3s ease,transform .45s cubic-bezier(.3,.7,.2,1);font-family:'Instrument Sans',sans-serif}
-.sol-label{color:#fff;font-size:2.35cqw;font-weight:500;white-space:nowrap}
-.sol-label i{font-style:normal;font-weight:400;font-size:1.75cqw;opacity:.75;margin-left:.6cqw}
-.sol-field{display:flex;align-items:center;height:7cqw;padding:0 1.6cqw;background:#fff;border-radius:.9cqw;border:1px solid #CFD3DC;box-shadow:0 0 0 0 #D3E0FB;transition:border-color .2s,box-shadow .25s}
-.sol-typed{display:inline-flex;align-items:center;white-space:pre;font-size:2.1cqw;color:#1a1a1a;line-height:1.3}
+.sol-shot{position:absolute;left:12.63%;top:35.41%;width:74.74%;height:64.59%;background:#fff;overflow:hidden;transition:width .6s cubic-bezier(.3,.7,.2,1)}
+.thumb .sol-shot img{display:block;width:100%;height:auto;object-fit:initial;transform:none!important}
+.thumb img.sol-input{position:absolute;left:61.2%;top:57%;width:35.5%;height:auto;object-fit:initial;border-radius:3px;box-shadow:0 10px 24px -10px rgba(0,0,0,.6);opacity:0;transform:translateX(60%)!important;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .35s ease}
 a.card:hover .sol-shot,a.card:focus-visible .sol-shot{width:45.79%}
-a.card:hover .sol-input,a.card:focus-visible .sol-input{opacity:1;transform:none;transition-delay:.3s}
-a.card:hover .sol-field,a.card:focus-visible .sol-field{border-color:#3773F0;box-shadow:0 0 0 .55cqw #D3E0FB;transition-delay:.6s}
-.sol-ch{display:inline-block;max-width:0;overflow:hidden}
-.sol-caret{display:inline-block;width:.22cqw;height:1.25em;margin-left:.15cqw;background:#1a1a1a;opacity:0}
-a.card:hover .sol-ch,a.card:focus-visible .sol-ch{animation:sol-ch 1ms calc(.85s + var(--i) * 75ms) forwards}
-a.card:hover .sol-caret,a.card:focus-visible .sol-caret{animation:sol-caret .8s step-end .85s infinite}
-@keyframes sol-ch{to{max-width:1em}}
-@keyframes sol-caret{0%,49%{opacity:1}50%,100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.sol-shot,.sol-input,.sol-field{transition:none}a.card:hover .sol-ch{animation:none;max-width:1em}}
+a.card:hover .thumb img.sol-input,a.card:focus-visible .thumb img.sol-input{opacity:1;transform:none!important;transition-delay:.25s}
+@media (prefers-reduced-motion:reduce){.sol-shot,.thumb img.sol-input{transition:none}}
+
+/* ZOVU card: mark with a loading bar (work in progress) */
+.thumb:has(.zovu-thumb){display:block}
+.zovu-thumb{position:absolute;inset:0}
+.zovu-mark{position:absolute;left:43.86%;top:40.43%;width:12.1%;height:auto}
+.zovu-bar{position:absolute;left:50%;top:66%;width:22%;height:3px;transform:translateX(-50%);background:rgba(255,255,255,.16);border-radius:3px;overflow:hidden}
+.zovu-bar span{position:absolute;left:0;top:0;bottom:0;width:0;background:#fff;border-radius:3px;animation:zovu-load 3.2s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes zovu-load{0%{width:0;opacity:1}70%{width:100%;opacity:1}85%{width:100%;opacity:0}100%{width:0;opacity:0}}
+@media (prefers-reduced-motion:reduce){.zovu-bar span{animation:none;width:62%}}

@@ -20,7 +20,9 @@ export type Project = {
   frame?: { left: string; top: string; src?: string };
   tint: string;
   /** custom hover thumbnail (School of Leadership) */
-  solThumb?: boolean; // placeholder background
+  solThumb?: boolean;
+  /** logo + loading bar thumbnail (ZOVU, in progress) */
+  zovuThumb?: boolean; // placeholder background
 };
 
 export const projects: Project[] = [
@@ -37,9 +39,10 @@ export const projects: Project[] = [
     slug: "zovu",
     title: "ZOVU",
     subtitle: "Untangling navigation for a hospitality platform",
-    tags: ["Product design", "SaaS", "Mobile commerce"],
+    tags: ["Product Design", "SaaS", "Mobile commerce"],
     inProgress: true,
-    tint: "#e8e6e1",
+    tint: "#000000",
+    zovuThumb: true,
   },
   {
     slug: "matchwise",
@@ -54,7 +57,7 @@ export const projects: Project[] = [
     slug: "school-of-leadership",
     title: "School of Leadership",
     subtitle: "Designing About and Get in Touch pages that help parents trust a new program",
-    tags: ["User interviews", "UI design", "Design systems"],
+    tags: ["UX research", "Website redesign", "Education"],
     href: "/work/school-of-leadership",
     tint: "#000068",
     solThumb: true,
