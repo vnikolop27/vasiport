@@ -405,7 +405,9 @@ a.card:hover .thumb img.sol-input,a.card:focus-visible .thumb img.sol-input{opac
 .thumb:has(.zovu-thumb){display:block}
 .zovu-thumb{position:absolute;inset:0}
 .zovu-mark{position:absolute;left:43.86%;top:40.43%;width:12.1%;height:auto}
-.zovu-bar{position:absolute;left:50%;top:66%;width:22%;height:3px;transform:translateX(-50%);background:rgba(255,255,255,.16);border-radius:3px;overflow:hidden}
-.zovu-bar span{position:absolute;left:0;top:0;bottom:0;width:0;background:#fff;border-radius:3px;animation:zovu-load 3.2s cubic-bezier(.45,.05,.3,1) infinite}
-@keyframes zovu-load{0%{width:0;opacity:1}70%{width:100%;opacity:1}85%{width:100%;opacity:0}100%{width:0;opacity:0}}
-@media (prefers-reduced-motion:reduce){.zovu-bar span{animation:none;width:62%}}
+.zovu-bar{position:absolute;left:50%;top:66%;width:22%;height:3px;transform:translateX(-50%);background:rgba(255,255,255,.16);border-radius:3px;overflow:hidden;opacity:0;transition:opacity .15s}
+.zovu-bar span{position:absolute;left:0;top:0;bottom:0;width:0;background:#fff;border-radius:3px}
+.card:hover .zovu-bar{opacity:1}
+.card:hover .zovu-bar span{animation:zovu-load 1.6s cubic-bezier(.45,.05,.3,1) forwards}
+@keyframes zovu-load{from{width:0}to{width:100%}}
+@media (prefers-reduced-motion:reduce){.card:hover .zovu-bar span{animation:none;width:100%}}
