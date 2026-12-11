@@ -396,10 +396,13 @@ section.row > .wide{grid-column:1/-1;margin-top:28px}
 .thumb img.sol-logo{position:absolute;left:12.63%;top:8.13%;width:32.6%;height:auto;object-fit:initial;transform:none!important}
 .sol-shot{position:absolute;left:12.63%;top:35.41%;width:74.74%;height:64.59%;background:#fff;overflow:hidden;transition:width .6s cubic-bezier(.3,.7,.2,1)}
 .thumb .sol-shot img{display:block;width:100%;height:auto;object-fit:initial;transform:none!important}
-.thumb img.sol-input{position:absolute;left:61.2%;top:57%;width:35.5%;height:auto;object-fit:initial;border-radius:3px;box-shadow:0 10px 24px -10px rgba(0,0,0,.6);opacity:0;transform:translateX(60%)!important;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .35s ease}
 a.card:hover .sol-shot,a.card:focus-visible .sol-shot{width:45.79%}
-a.card:hover .thumb img.sol-input,a.card:focus-visible .thumb img.sol-input{opacity:1;transform:none!important;transition-delay:.25s}
-@media (prefers-reduced-motion:reduce){.sol-shot,.thumb img.sol-input{transition:none}}
+.thumb img.sol-panel,.thumb img.sol-field{position:absolute;left:61%;width:36.5%;height:auto;object-fit:initial;border-radius:4px;box-shadow:0 12px 28px -12px rgba(0,0,0,.65);opacity:0;transform:translateX(55%)!important;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .35s ease}
+.thumb img.sol-panel{top:35.41%}
+.thumb img.sol-field{top:75%}
+a.card:hover .thumb img.sol-panel,a.card:focus-visible .thumb img.sol-panel{opacity:1;transform:none!important;transition-delay:.22s}
+a.card:hover .thumb img.sol-field,a.card:focus-visible .thumb img.sol-field{opacity:1;transform:none!important;transition-delay:.4s}
+@media (prefers-reduced-motion:reduce){.sol-shot,.thumb img.sol-panel,.thumb img.sol-field{transition:none}}
 
 /* ZOVU card: mark with a loading bar (work in progress) */
 .thumb:has(.zovu-thumb){display:block}

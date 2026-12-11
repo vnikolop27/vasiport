@@ -16,10 +16,12 @@ function Card({ p, index }: { p: Project; index: number }) {
             <img className="sol-logo" src="/work/thumbs/sol-logo.png" alt="" width={744} height={120} />
             <span className="sol-shot">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/work/thumbs/sol-redesign.webp" alt="" width={1200} height={760} />
+              <img src="/work/thumbs/sol-redesign.webp" alt="" width={1200} height={1500} />
             </span>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="sol-input" src="/work/thumbs/sol-input.webp" alt="" width={1502} height={352} />
+            <img className="sol-panel" src="/work/thumbs/sol-panel.webp" alt="" width={455} height={326} />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="sol-field" src="/work/thumbs/sol-field.webp" alt="" width={862} height={174} />
           </>
         ) : p.zovuThumb ? (
           <span className="zovu-thumb" aria-hidden="true">
