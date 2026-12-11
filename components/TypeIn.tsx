@@ -7,8 +7,8 @@ import { useEffect } from "react";
 // finished sentence never flashes. Letters inside "Visual Arts" are revealed in
 // place, so its paint hover keeps working.
 
-const SPEED = 22; // ms per character
-const PAUSE = 260; // extra pause after a full stop
+const SPEED = 40; // ms per character
+const PAUSE = 420; // extra pause after a full stop
 
 export default function TypeIn() {
   useEffect(() => {
