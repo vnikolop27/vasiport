@@ -101,8 +101,9 @@ export default function Matchlio() {
           <div className="body">
             <h2>Evidence over scores.</h2>
             <p>
-              An AI that says “great fit” is easy to build and hard to trust. So I wrote one rule into the product:
-              Matchlio can’t claim anything about you that it can’t point to.
+              Job matchers score your CV against jobs you’ve already found. Matchlio finds the jobs for you and
+              scores each one against your case studies as well as your resume. It shows which project proves you
+              can do the work, and costs nothing per job.
             </p>
           </div>
           <div className="wide">
