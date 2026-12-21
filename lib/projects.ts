@@ -45,8 +45,8 @@ export const projects: Project[] = [
     zovuThumb: true,
   },
   {
-    slug: "matchwise",
-    title: "Matchwise",
+    slug: "matchlio",
+    title: "Matchlio",
     subtitle: "An AI agent that matches portfolios to the right jobs",
     tags: ["Product design", "AI agent", "Job matching"],
     inProgress: true,
