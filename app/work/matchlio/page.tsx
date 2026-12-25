@@ -34,6 +34,49 @@ const decisions = [
   },
 ];
 
+// Captions from Vasili's Figma file (the text above each screen).
+const screens = [
+  {
+    name: "Find jobs that fit your work",
+    text: "Upload your resume and portfolio once. Matchlio finds live openings and ranks every one by how well your real experience fits — with the reasons.",
+    notes: [
+      "When you click Find my matches, Matchlio reads your site's case studies and scores jobs against them. Sites built in Behance, Notion or Figma show little text: upload those case studies as PDFs.",
+      "LinkedIn job alerts: reads only LinkedIn job alert emails, never the rest of your inbox, and never sends or changes anything. After the first import, new alerts are checked each time you open Matchlio.",
+    ],
+    img: "/work/matchlio/s-find.webp",
+    h: 972,
+    alt: "Find jobs: resume, portfolio and search settings on the left; 8 openings on the right, each with an 88% fit.",
+  },
+  {
+    name: "Check a job",
+    text: "Paste the full posting. You get a weighted match score, verified evidence, your best 2–3 projects for this role and resume edits — never invented experience.",
+    img: "/work/matchlio/s-check.webp",
+    h: 739,
+    alt: "Analyze a job: a posting URL field, a large job description box and an Analyze match button.",
+  },
+  {
+    name: "Profile",
+    text: "Everything here comes from documents you add. Each item links back to the line it was read from; anything Claude could not find word-for-word is flagged “check”. Edit or remove anything that is wrong.",
+    img: "/work/matchlio/s-profile.webp",
+    h: 875,
+    alt: "My Profile: a drop zone for resume and case-study files, the sources read so far, and the portfolio projects and experience extracted from them.",
+  },
+  {
+    name: "Portfolio review",
+    text: "Candid feedback from a hiring manager’s point of view: what a recruiter sees in the first 10 seconds, what works, what doesn’t, and what to fix first.",
+    img: "/work/matchlio/s-review.webp",
+    h: 875,
+    alt: "Portfolio review results: a 76 out of 100 score ring, an overall assessment, and the category breakdown starting with case study storytelling.",
+  },
+  {
+    name: "My jobs",
+    text: "Jobs you saved or analysed, by stage. Change the stage as you apply; it’s kept with your profile.",
+    img: "/work/matchlio/s-myjobs.webp",
+    h: 797,
+    alt: "My jobs board with four columns: Saved, Applied, Offer and Rejected, each job card showing its fit percentage and a reason.",
+  },
+];
+
 /* eslint-disable @next/next/no-img-element */
 export default function Matchlio() {
   return (
@@ -70,7 +113,7 @@ export default function Matchlio() {
 
         <figure style={{ margin: "8px 0 0" }}>
           <div className="shot">
-            <img src="/work/matchlio/matches.webp" alt="Matchlio's Find jobs page: resume and portfolio on the left, '40 openings, ranked for you' on the right, each with a percentage fit and a reason." width={1600} height={1000} />
+            <img src="/work/matchlio/hero.webp" alt="Matchlio dashboard: a cobalt sidebar, four stats (average match, jobs analysed, applications in progress, profile strength) and the top five matches with their fit percentages." width={1400} height={875} />
           </div>
         </figure>
 
@@ -93,6 +136,31 @@ export default function Matchlio() {
               <li>Fit scores elsewhere don’t explain themselves: a percentage, no reason.</li>
               <li>Openings are scattered across dozens of boards and company careers pages.</li>
             </ul>
+          </div>
+        </section>
+
+        <section className="row">
+          <p className="mono">What it does</p>
+          <div className="body">
+            <h2>Five screens, one job search</h2>
+          </div>
+          <div className="wide">
+            <div className="does">
+              {screens.map((x) => (
+                <figure key={x.name} className="does-item">
+                  <figcaption>
+                    <h3>{x.name}</h3>
+                    <p>{x.text}</p>
+                    {x.notes?.map((n) => (
+                      <p key={n} className="does-note">{n}</p>
+                    ))}
+                  </figcaption>
+                  <div className="shot">
+                    <img src={x.img} alt={x.alt} width={1400} height={x.h} loading="lazy" />
+                  </div>
+                </figure>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -213,7 +281,7 @@ export default function Matchlio() {
             <p>One job, end to end: the score, the verdict, why you fit and what to fix before applying.</p>
             <figure style={{ marginTop: 8 }}>
               <div className="shot">
-                <img src="/work/matchlio/analysis.webp" alt="Full analysis for a Betterment Product Designer role: 72/100, 'Consider — reasonable fit with identifiable gaps', why you fit, what to shore up, and collapsible sections." width={1400} height={1229} loading="lazy" />
+                <img src="/work/matchlio/analysis-new.webp" alt="Full analysis for a Betterment Product Designer role: 72/100, 'Consider — reasonable fit with identifiable gaps', why you fit, what to shore up, and collapsible sections." width={1400} height={875} loading="lazy" />
               </div>
               <figcaption className="cap">Full analysis · real Betterment posting, found by the connector</figcaption>
             </figure>

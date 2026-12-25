@@ -438,3 +438,11 @@ html.pre-type h1.intro{visibility:hidden}
 @media(max-width:760px){.arch{grid-template-columns:1fr}.arch-arrow{transform:rotate(90deg);justify-self:center}.dec{grid-template-columns:1fr}}
 /* Visually hidden, still read by screen readers and crawlers */
 .va-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* Matchlio: what it does */
+.does{display:flex;flex-direction:column;gap:56px;margin-top:8px}
+.does-item{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:start;margin:0}
+.does-item h3{font-size:20px;margin:0 0 10px}
+.does-item p{font-size:15.5px;line-height:1.6;margin:0 0 10px}
+.does-item .does-note{font-size:13.5px;color:var(--muted)}
+@media(max-width:760px){.does-item{grid-template-columns:minmax(0,1fr);gap:16px}}
