@@ -51,7 +51,9 @@ export default function VisualArts() {
   let pi = 0;
   const n = WORD.length;
   return (
-    <span ref={ref} className={`va${on ? " on" : ""}`} tabIndex={0} aria-label={WORD} onMouseEnter={paint} onFocus={paint} onTouchStart={paint}>
+    <span ref={ref} className={`va${on ? " on" : ""}`} tabIndex={0} onMouseEnter={paint} onFocus={paint} onTouchStart={paint}>
+      {/* Real text for screen readers, search engines and text readers; the painted letters below are decorative. */}
+      <span className="va-sr">{WORD}</span>
       {WORD.split("").map((ch, i) => {
         if (ch === " ") return <span key={i} className="va-sp" aria-hidden="true"> </span>;
         const c = PAINTS[pi++ % PAINTS.length];

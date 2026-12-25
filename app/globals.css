@@ -173,12 +173,12 @@ footer.site{margin-top:96px}
 /* Hellas Direct: laptop peeks up from the bottom and lifts on hover */
 .thumb img.peek{position:absolute;height:auto;object-fit:initial;transform:translateY(0);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 a.card:hover .thumb img.peek,a.card:focus-visible .thumb img.peek{transform:translateY(-12%)}
-/* Matchwise: white frame from the bottom right grows on hover */
+/* Matchlio: white frame from the bottom right grows on hover */
 .frame-in{position:absolute;right:0;bottom:0;background:#fff;transform-origin:100% 100%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .card:hover .frame-in{transform:scale(1.08)}
 @media (prefers-reduced-motion:reduce){.thumb img.peek,.frame-in{transition:none}}
 
-/* Matchwise: product UI inside the white frame */
+/* Matchlio: product UI inside the white frame */
 .frame-in{overflow:hidden}
 .frame-in img{position:absolute;top:0;left:0;width:100%;height:auto;object-fit:initial;transform:none}
 a.card:hover .frame-in img{transform:none}
@@ -436,3 +436,5 @@ html.pre-type h1.intro{visibility:hidden}
 .dec h3{font-size:17px;margin:0 0 8px}
 .dec p{font-size:14.5px;line-height:1.55;margin:0;color:var(--muted)}
 @media(max-width:760px){.arch{grid-template-columns:1fr}.arch-arrow{transform:rotate(90deg);justify-self:center}.dec{grid-template-columns:1fr}}
+/* Visually hidden, still read by screen readers and crawlers */
+.va-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}

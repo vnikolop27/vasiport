@@ -28,7 +28,7 @@ export default function HellasDirect() {
     </dl>
 
     <div className="stats">
-      <div className="stat"><b>+15%</b><span className="mono">Navigation success (Google Analytics)</span></div>
+      <div className="stat"><b>+15%</b><span className="mono">Navigation success · Jun–Aug 2025</span></div>
       <div className="stat"><b>7</b><span className="mono">Competitors analyzed</span></div>
     </div>
 
@@ -135,6 +135,10 @@ export default function HellasDirect() {
           <div className="change"><span className="before">ENFIA under Info</span><span className="arrow">→</span><span>Moved under Home</span></div>
           <div className="change"><span className="before">Claims as its own link</span><span className="arrow">→</span><span>Added to Services</span></div>
         </div>
+        <p style={{ marginTop: 28 }}>
+          <b>About the +15%:</b> navigation success rate in Google Analytics, measured between June and August 2025.
+          It reflects the version the team shipped, adapted from my proposal, not my design alone.
+        </p>
       </div>
     </section>
 

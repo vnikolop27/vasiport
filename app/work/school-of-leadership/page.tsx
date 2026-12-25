@@ -29,7 +29,7 @@ const aboutStory: Note[] = [
   { side: "right", y: 46, ax: 92, ay: 48, text: "A numbered timeline: Bangkok to six countries at a glance." },
 ];
 const aboutImpact: Note[] = [
-  { side: "right", y: 36, ax: 85, ay: 30, text: "The proof parents asked for, in numbers: alumni, mentors, partners and countries." },
+  { side: "right", y: 36, ax: 85, ay: 30, text: "The proof the parent asked for, in numbers: alumni, mentors, partners and countries." },
   { side: "left", y: 58, ax: 27.8, ay: 64, text: "One clear next step, using the pilot’s primary button." },
 ];
 const gitVersions: { src: string; label: string; alt: string; mirror?: boolean; notes: Note[] }[] = [
@@ -68,7 +68,7 @@ const gitVersions: { src: string; label: string; alt: string; mirror?: boolean; 
     label: "v4 · Email first, form as backup",
     alt: "Final version on cyan (#99D9F7): 'Via email' with the address in a copy button, then 'Or enquiry' with name, email, 'You are a…', message and Submit.",
     notes: [
-      { side: "right", y: 36, ax: 64, ay: 40, text: "Email comes first, one click to copy: the direct channel parents asked for." },
+      { side: "right", y: 36, ax: 64, ay: 40, text: "Email comes first, one click to copy: the direct channel the parent asked for." },
       { side: "right", y: 55, ax: 65.8, ay: 54.2, text: "Promises a reply, the worry that kept people from writing." },
       { side: "right", y: 74, ax: 72, ay: 76.7, text: "“You are a…” replaces Topic: people say who they are, SoL routes it." },
     ],
@@ -121,8 +121,8 @@ export default function SchoolOfLeadership() {
           <p className="mono">Context</p>
           <div className="body">
             <p>
-              School of Leadership (SoL) runs leadership programs for young people, schools and companies, and has
-              grown from Bangkok to six countries. Its website was hard to act on: wordy pages, no proof of past work,
+              School of Leadership (SoL) runs leadership programs for young people, schools and companies. Its
+              website was hard to act on: wordy pages, no proof of past work,
               and no clear way to apply or reach out.
             </p>
             <p>
@@ -236,7 +236,8 @@ export default function SchoolOfLeadership() {
                 </div>
                 <p>
                   Four versions. v4 answers the parent directly: the email address comes first, one click to copy,
-                  and the form becomes a short backup that promises a reply.
+                  and the form becomes a short backup that promises a reply. She’d also mentioned WhatsApp, but SoL
+                  had no WhatsApp line, so email became the direct channel.
                 </p>
                 <Annotated src={gitVersions[0].src} alt={gitVersions[0].alt} w={900} h={938} ratio={1.6} imgLeft={6} imgWidth={44} notes={gitVersions[0].notes} label={gitVersions[0].label} />
                 <div className="mid-versions">
