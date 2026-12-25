@@ -36,6 +36,15 @@ export const projects: Project[] = [
     tint: "#e7e7e7",
   },
   {
+    slug: "school-of-leadership",
+    title: "School of Leadership",
+    subtitle: "Designing About and Get in Touch pages that help parents trust a new program",
+    tags: ["Accessibility", "Website redesign", "EdTech"],
+    href: "/work/school-of-leadership",
+    tint: "#000068",
+    solThumb: true,
+  },
+  {
     slug: "zovu",
     title: "ZOVU",
     subtitle: "Untangling navigation for a hospitality platform",
@@ -52,14 +61,5 @@ export const projects: Project[] = [
     inProgress: true,
     frame: { left: "25.26%", top: "35.41%", src: "/work/thumbs/matchwise-ui.webp" },
     tint: "#304ac7",
-  },
-  {
-    slug: "school-of-leadership",
-    title: "School of Leadership",
-    subtitle: "Designing About and Get in Touch pages that help parents trust a new program",
-    tags: ["Accessibility", "Website redesign", "EdTech"],
-    href: "/work/school-of-leadership",
-    tint: "#000068",
-    solThumb: true,
   },
 ];
