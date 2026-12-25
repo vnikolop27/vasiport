@@ -121,8 +121,8 @@ export default function SchoolOfLeadership() {
           <p className="mono">Context</p>
           <div className="body">
             <p>
-              School of Leadership (SoL) runs leadership programs for young people, schools and companies, and has
-              grown from Bangkok to six countries. Its website was hard to act on: wordy pages, no proof of past work,
+              School of Leadership (SoL) runs leadership programs for young people, schools and companies. Its
+              website was hard to act on: wordy pages, no proof of past work,
               and no clear way to apply or reach out.
             </p>
             <p>
