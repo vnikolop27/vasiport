@@ -44,22 +44,22 @@ const screens = [
       "LinkedIn job alerts: reads only LinkedIn job alert emails, never the rest of your inbox, and never sends or changes anything. After the first import, new alerts are checked each time you open Matchlio.",
     ],
     img: "/work/matchlio/s-find.webp",
-    h: 972,
-    alt: "Find jobs: resume, portfolio and search settings on the left; 8 openings on the right, each with an 88% fit.",
+    h: 875,
+    alt: "Find jobs: resume and portfolio on the left; 40 openings ranked on the right, each a card with its fit percentage, why you qualify and a Full analysis button.",
   },
   {
     name: "Check a job",
     text: "Paste the full posting. You get a weighted match score, verified evidence, your best 2–3 projects for this role and resume edits — never invented experience.",
     img: "/work/matchlio/s-check.webp",
-    h: 739,
-    alt: "Analyze a job: a posting URL field, a large job description box and an Analyze match button.",
+    h: 875,
+    alt: "Analyze a job: a Greenhouse posting link and the pasted Betterment job description, ready to analyse.",
   },
   {
     name: "Profile",
     text: "Everything here comes from documents you add. Each item links back to the line it was read from; anything Claude could not find word-for-word is flagged “check”. Edit or remove anything that is wrong.",
     img: "/work/matchlio/s-profile.webp",
     h: 875,
-    alt: "My Profile: a drop zone for resume and case-study files, the sources read so far, and the portfolio projects and experience extracted from them.",
+    alt: "Profile: a drop zone for files, the three sources read (resume and two case studies), and the portfolio projects pulled from them.",
   },
   {
     name: "Portfolio review",
@@ -110,13 +110,6 @@ export default function Matchlio() {
             <dd>Nov – Dec 2026 · live, in personal use</dd>
           </div>
         </dl>
-
-        <figure style={{ margin: "8px 0 0" }}>
-          <div className="shot">
-            <img src="/work/matchlio/hero.webp" alt="Matchlio dashboard: a cobalt sidebar, four stats (average match, jobs analysed, applications in progress, profile strength) and the top five matches with their fit percentages." width={1400} height={875} />
-          </div>
-        </figure>
-
         <section className="row">
           <p className="mono">Context</p>
           <div className="body">
