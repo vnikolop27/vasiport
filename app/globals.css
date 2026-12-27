@@ -446,3 +446,5 @@ html.pre-type h1.intro{visibility:hidden}
 .does-item p{font-size:15.5px;line-height:1.6;margin:0 0 10px}
 .does-item .does-note{font-size:13.5px;color:var(--muted)}
 @media(max-width:760px){.does-item{grid-template-columns:minmax(0,1fr);gap:16px}}
+
+.does-list{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5}

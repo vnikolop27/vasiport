@@ -29,19 +29,21 @@ const decisions = [
     d: "The first analysis was one long page. It now opens on the score, a two-line verdict, why you fit and what to shore up, with requirements, case studies and resume edits in collapsible sections.",
   },
   {
-    t: "Results you can trust",
-    d: "Jobs stay in the city you searched (Manhattan Beach is not New York), internships are hidden unless you ask for them, and closed postings are checked and dimmed.",
+    t: "Junior means junior",
+    d: "An entry-level search used to return roles asking for 3 to 8 years. Now it keeps only roles that say they’re early-career, even if that’s a handful, and lists roles one step up separately under “You could also apply to”, each with the years it asks for.",
   },
 ];
 
-// Captions from Vasili's Figma file (the text above each screen).
-const screens = [
+// Based on the captions in Vasili's Figma file, as bullets for skimming.
+const screens: { name: string; points: string[]; img: string; h: number; alt: string }[] = [
   {
     name: "Find jobs that fit your work",
-    text: "Upload your resume and portfolio once. Matchlio finds live openings and ranks every one by how well your real experience fits — with the reasons.",
-    notes: [
-      "When you click Find my matches, Matchlio reads your site's case studies and scores jobs against them. Sites built in Behance, Notion or Figma show little text: upload those case studies as PDFs.",
-      "LinkedIn job alerts: reads only LinkedIn job alert emails, never the rest of your inbox, and never sends or changes anything. After the first import, new alerts are checked each time you open Matchlio.",
+    points: [
+      "Upload your resume and portfolio once",
+      "Finds live openings across 16 job sources and ranks each by how well your experience fits, with the reason",
+      "Reads the case studies on your portfolio site; Behance, Notion or Figma sites can be uploaded as PDFs",
+      "Imports LinkedIn job alerts from Gmail, reading only those emails and never sending anything",
+      "Entry-level and junior searches show only early-career roles, plus a separate list of roles one step up",
     ],
     img: "/work/matchlio/s-find.webp",
     h: 875,
@@ -49,28 +51,47 @@ const screens = [
   },
   {
     name: "Check a job",
-    text: "Paste the full posting. You get a weighted match score, verified evidence, your best 2–3 projects for this role and resume edits — never invented experience.",
+    points: [
+      "Paste a posting or its link",
+      "Get a weighted match score with verified evidence",
+      "See your best 2–3 projects for this role",
+      "Get resume edits, never invented experience",
+    ],
     img: "/work/matchlio/s-check.webp",
     h: 875,
     alt: "Analyze a job: a Greenhouse posting link and the pasted Betterment job description, ready to analyse.",
   },
   {
     name: "Profile",
-    text: "Everything here comes from documents you add. Each item links back to the line it was read from; anything Claude could not find word-for-word is flagged “check”. Edit or remove anything that is wrong.",
+    points: [
+      "Built only from the documents you add",
+      "Every item links back to the line it was read from",
+      "Anything not found word for word is flagged “check”",
+      "Edit or remove anything that’s wrong",
+    ],
     img: "/work/matchlio/s-profile.webp",
     h: 875,
     alt: "Profile: a drop zone for files, the three sources read (resume and two case studies), and the portfolio projects pulled from them.",
   },
   {
     name: "Portfolio review",
-    text: "Candid feedback from a hiring manager’s point of view: what a recruiter sees in the first 10 seconds, what works, what doesn’t, and what to fix first.",
+    points: [
+      "Feedback from a hiring manager’s point of view",
+      "What a recruiter sees in the first 10 seconds",
+      "What works, what doesn’t, and what to fix first",
+      "A score out of 100 across 7 weighted criteria",
+    ],
     img: "/work/matchlio/s-review.webp",
     h: 875,
     alt: "Portfolio review results: a 76 out of 100 score ring, an overall assessment, and the category breakdown starting with case study storytelling.",
   },
   {
     name: "My jobs",
-    text: "Jobs you saved or analysed, by stage. Change the stage as you apply; it’s kept with your profile.",
+    points: [
+      "Every job you saved or analysed, by stage: Saved, Applied, Offer, Rejected",
+      "Change the stage as you apply",
+      "Kept with your profile",
+    ],
     img: "/work/matchlio/s-myjobs.webp",
     h: 797,
     alt: "My jobs board with four columns: Saved, Applied, Offer and Rejected, each job card showing its fit percentage and a reason.",
@@ -143,10 +164,11 @@ export default function Matchlio() {
                 <figure key={x.name} className="does-item">
                   <figcaption>
                     <h3>{x.name}</h3>
-                    <p>{x.text}</p>
-                    {x.notes?.map((n) => (
-                      <p key={n} className="does-note">{n}</p>
-                    ))}
+                    <ul className="does-list">
+                      {x.points.map((n) => (
+                        <li key={n}>{n}</li>
+                      ))}
+                    </ul>
                   </figcaption>
                   <div className="shot">
                     <img src={x.img} alt={x.alt} width={1400} height={x.h} loading="lazy" />
@@ -304,14 +326,7 @@ export default function Matchlio() {
         <section className="row">
           <p className="mono">Outcome</p>
           <div className="body">
-            <h2>Final design</h2>
-            <p>One job, end to end: the score, the verdict, why you fit and what to fix before applying.</p>
-            <figure style={{ marginTop: 8 }}>
-              <div className="shot">
-                <img src="/work/matchlio/analysis-new.webp" alt="Full analysis for a Betterment Product Designer role: 72/100, 'Consider — reasonable fit with identifiable gaps', why you fit, what to shore up, and collapsible sections." width={1400} height={875} loading="lazy" />
-              </div>
-              <figcaption className="cap">Full analysis · real Betterment posting, found by the connector</figcaption>
-            </figure>
+            <h2>Where it stands</h2>
             <div className="stats3">
               <div><b>16</b><span>Job sources searched in one go, from startup boards to big-company careers sites.</span></div>
               <div><b>~350k</b><span>Open listings in the daily index, from about 12,000 employers.</span></div>
@@ -330,7 +345,7 @@ export default function Matchlio() {
             </p>
             <p>
               Building it myself changed how I design. Using Matchlio every day showed me problems no mockup would
-              have, like a second score that confused people and results from the wrong city.
+              have.
             </p>
             <p>Next, I’d test it with other job seekers and add sign-in before sharing it more widely.</p>
           </div>
