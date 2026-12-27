@@ -260,6 +260,40 @@ export default function Matchlio() {
         </section>
 
         <section className="row">
+          <p className="mono">Before and after</p>
+          <div className="body">
+            <h2>From the November build to my Figma design</h2>
+            <p>
+              The same Find jobs screen, changing step by step: the top bar becomes a sidebar, the type and labels
+              change, the spacing opens up, and the job rows become cards.
+            </p>
+            <figure style={{ margin: "20px 0 0" }}>
+              <div className="shot">
+                <video
+                  src="/work/matchlio/before-after.mp4"
+                  poster="/work/matchlio/before-after-poster.webp"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  width={900}
+                  height={900}
+                  aria-label="Animation: Matchlio's Find jobs screen changes from a cobalt top bar with Space Grotesk headings to a cobalt sidebar, Inter headings, more spacing and job cards with rounded corners."
+                  style={{ display: "block", width: "100%", height: "auto" }}
+                />
+              </div>
+              <figcaption className="mono">
+                Animation made with{" "}
+                <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener noreferrer">
+                  unslop by @heydamir
+                </a>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section className="row">
           <p className="mono">Decisions</p>
           <div className="body">
             <h2>What I changed after using it</h2>
