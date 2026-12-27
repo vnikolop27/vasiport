@@ -448,3 +448,14 @@ html.pre-type h1.intro{visibility:hidden}
 @media(max-width:760px){.does-item{grid-template-columns:minmax(0,1fr);gap:16px}}
 
 .does-list{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5}
+
+/* Matchlio: numbered pins, its own annotation style (cobalt, no leader lines) */
+.pins{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:36px;align-items:start;margin:8px 0 0}
+.pins-img{position:relative}
+.pins-img img{display:block;width:100%;height:auto}
+.pin{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:#0e27e8;color:#fff;font:700 13px/28px Inter,system-ui,sans-serif;text-align:center;box-shadow:0 0 0 3px #fff,0 2px 8px rgba(14,39,232,.35)}
+.pin-static{position:static;transform:none;flex:none;box-shadow:none}
+.pins figcaption .mono{margin:0 0 14px;color:var(--muted)}
+.pins-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+.pins-list li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.5}
+@media(max-width:860px){.pins{grid-template-columns:minmax(0,1fr);gap:20px}.pins-img .pin{width:17px;height:17px;font-size:10px;line-height:17px;box-shadow:0 0 0 2px #fff}}

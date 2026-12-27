@@ -3,7 +3,6 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
-import Annotated, { type Note } from "@/components/Annotated";
 
 export const metadata: Metadata = {
   title: "Matchlio",
@@ -11,12 +10,13 @@ export const metadata: Metadata = {
     "An AI job-matching tool that scores every opening against a real resume and portfolio, and shows the evidence behind each score.",
 };
 
-const evidence: Note[] = [
-  { side: "left", y: 30, ax: 31, ay: 62.7, text: "Every claim quotes the exact line from the resume or case study it rests on." },
-  { side: "left", y: 68, ax: 20.4, ay: 66.9, text: "Quotes are checked against the file. If a line can’t be found word for word, it’s flagged “check”." },
-  { side: "right", y: 20, ax: 91.6, ay: 17.2, text: "What the profile can’t back up is called a gap, never stretched to fit." },
-  { side: "right", y: 48, ax: 91.3, ay: 28.3, text: "“Verified” needs a citation. With no evidence attached, the server downgrades it to a gap." },
-  { side: "right", y: 80, ax: 89.2, ay: 75.6, text: "Experience from a nearby field counts, but is labeled transferable, not verified." },
+// Numbered pins on the requirements screen (x, y in % of the image).
+const pins = [
+  { x: 2.8, y: 18.1, text: "What your profile can’t back up is called a gap, never stretched to fit." },
+  { x: 2.8, y: 29.5, text: "“Verified” needs a citation. With no evidence attached, the app downgrades it to a gap." },
+  { x: 2.8, y: 41.6, text: "Every claim quotes the exact line from the resume or case study it rests on." },
+  { x: 2.8, y: 51, text: "Quotes are checked against the file. If a line can’t be found word for word, it’s flagged “check”." },
+  { x: 2.8, y: 75.1, text: "Experience from a nearby field counts, but is labeled transferable, not verified." },
 ];
 
 const decisions = [
@@ -190,17 +190,33 @@ export default function Matchlio() {
             </p>
           </div>
           <div className="wide">
-            <Annotated
-              src="/work/matchlio/evidence.webp"
-              alt="Requirements for a Betterment Product Designer role: 3+ years marked Potential gap; portfolio, research and design-system requirements marked Verified match with quoted resume lines; AI tools marked Transferable match."
-              w={1200}
-              h={1024}
-              ratio={1.55}
-              imgLeft={25}
-              imgWidth={50}
-              notes={evidence}
-              label="Full analysis · requirements"
-            />
+            <figure className="pins">
+              <div className="pins-img shot">
+                <img
+                  src="/work/matchlio/requirements.webp"
+                  alt="Full analysis requirements for a Betterment Product Designer role: 3+ years marked Potential gap, the portfolio requirement marked Verified match with two quoted lines found in the source, and AI tools marked Transferable match."
+                  width={1406}
+                  height={1026}
+                  loading="lazy"
+                />
+                {pins.map((p, i) => (
+                  <span key={i} className="pin" style={{ left: `${p.x}%`, top: `${p.y}%` }} aria-hidden="true">
+                    {i + 1}
+                  </span>
+                ))}
+              </div>
+              <figcaption>
+                <p className="mono">Full analysis · requirements</p>
+                <ol className="pins-list">
+                  {pins.map((p, i) => (
+                    <li key={i}>
+                      <span className="pin pin-static">{i + 1}</span>
+                      <span>{p.text}</span>
+                    </li>
+                  ))}
+                </ol>
+              </figcaption>
+            </figure>
           </div>
         </section>
 
@@ -329,7 +345,7 @@ export default function Matchlio() {
             <h2>Where it stands</h2>
             <div className="stats3">
               <div><b>16</b><span>Job sources searched in one go, from startup boards to big-company careers sites.</span></div>
-              <div><b>~350k</b><span>Open listings in the daily index, from about 12,000 employers.</span></div>
+              <div><b>~300k</b><span>Open listings in the job index, from about 11,000 employers’ careers pages.</span></div>
               <div><b>0</b><span>AI requests to search and score a list. AI is saved for the one job you open.</span></div>
             </div>
           </div>
