@@ -277,8 +277,8 @@ export default function Matchlio() {
                   loop
                   playsInline
                   preload="metadata"
-                  width={900}
-                  height={900}
+                  width={1440}
+                  height={810}
                   aria-label="Animation: Matchlio's Find jobs screen changes from a cobalt top bar with Space Grotesk headings to a cobalt sidebar, Inter headings, more spacing and job cards with rounded corners."
                   style={{ display: "block", width: "100%", height: "auto" }}
                 />
