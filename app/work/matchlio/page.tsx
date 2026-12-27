@@ -190,11 +190,11 @@ export default function Matchlio() {
               <li>
                 <div className="step-head">
                   <span className="mono">01</span>
-                  <h3>Matchwise: a web app on free AI.</h3>
+                  <h3>Matchwise: a standalone web app.</h3>
                 </div>
                 <p>
-                  A Next.js app on Vercel with a free Gemini key and a handful of job sources. It proved the idea, but
-                  free AI limits stalled searches and coverage was thin.
+                  A Next.js app on Vercel with a handful of job sources. It proved the idea, but searches stalled and
+                  coverage was thin.
                 </p>
               </li>
               <li>
