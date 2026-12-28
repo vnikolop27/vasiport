@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { createPlayground } from "@/lib/playground-engine";
 
-/** The PLAYGROUND mini soccer game: cleat cursor, click to kick, one goal on the right. */
+/** The PLAYGROUND mini soccer game: cleat cursor, click to kick, 1v1 against a CPU player. */
 export default function Playground() {
   const ref = useRef<HTMLDivElement>(null);
 
