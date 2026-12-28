@@ -1,6 +1,6 @@
 import { LINKEDIN_URL } from "@/lib/site";
 
-export default function Footer({ connect = true }: { connect?: boolean }) {
+export default function Footer({ connect = true, top = true }: { connect?: boolean; top?: boolean }) {
   return (
     <>
       {connect && (
@@ -16,7 +16,7 @@ export default function Footer({ connect = true }: { connect?: boolean }) {
       )}
       <footer className="site mono">
         <span>© {new Date().getFullYear()} Vasilios Nikolopoulos</span>
-        <a href="#top">Back to top ↑</a>
+        {top && <a href="#top">Back to top ↑</a>}
       </footer>
     </>
   );

@@ -119,7 +119,7 @@ export default function Home() {
           <Playground />
         </section>
       </main>
-      <Footer />
+      <Footer connect={false} top={false} />
     </div>
   );
 }
