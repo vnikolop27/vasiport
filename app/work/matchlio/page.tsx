@@ -12,11 +12,11 @@ export const metadata: Metadata = {
 
 // Numbered pins on the requirements screen (x, y in % of the image).
 const pins = [
-  { x: 2.8, y: 18.1, text: "What your profile can’t back up is called a gap, never stretched to fit." },
-  { x: 2.8, y: 29.5, text: "“Verified” needs a citation. With no evidence attached, the app downgrades it to a gap." },
-  { x: 2.8, y: 41.6, text: "Every claim quotes the exact line from the resume or case study it rests on." },
-  { x: 2.8, y: 51, text: "Quotes are checked against the file. If a line can’t be found word for word, it’s flagged “check”." },
-  { x: 2.8, y: 75.1, text: "Experience from a nearby field counts, but is labeled transferable, not verified." },
+  { x: 2.8, y: 18.1, text: "The posting asks for 3+ years and your resume shows about 1. Matchlio doesn’t round that up: it marks it as a gap." },
+  { x: 2.8, y: 29.5, text: "A requirement only counts as met when there’s proof from your own work. If the AI marks something as met but shows no proof, the app changes it back to a gap." },
+  { x: 2.8, y: 41.6, text: "This is the proof: a sentence copied from your Hellas Direct case study, so you can read it yourself instead of trusting a score." },
+  { x: 2.8, y: 51, text: "AI can misremember or reword a sentence. So Matchlio searches your actual file for it. “Found in source” means you really wrote it; if it isn’t there, it says “check”." },
+  { x: 2.8, y: 75.1, text: "Experience from a nearby area still counts, but it’s labeled transferable, not a full match." },
 ];
 
 const decisions = [
@@ -343,8 +343,7 @@ export default function Matchlio() {
           <p className="mono">Outcome</p>
           <div className="body">
             <h2>Where it stands</h2>
-            <div className="stats3">
-              <div><b>13 of 13</b><span>Application confirmations recognised in a real inbox, up from 3 in the first version.</span></div>
+            <div className="stats3" style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
               <div><b>~300k</b><span>Open listings in the job index, from about 11,000 employers’ careers pages.</span></div>
               <div><b>0</b><span>AI requests to search and score a list. AI is saved for the one job you open.</span></div>
             </div>
