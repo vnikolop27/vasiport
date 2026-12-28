@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import Callouts from "@/components/Callouts";
+import AutoVideo from "@/components/AutoVideo";
 
 export const metadata: Metadata = {
   title: "Matchlio",
@@ -36,7 +37,7 @@ const decisions = [
 ];
 
 // Based on the captions in Vasili's Figma file, as bullets for skimming.
-const screens: { name: string; points: string[]; img: string; h: number; alt: string }[] = [
+const screens: { name: string; points: string[]; clip: string; h: number; alt: string }[] = [
   {
     name: "Find jobs that fit your work",
     points: [
@@ -46,9 +47,9 @@ const screens: { name: string; points: string[]; img: string; h: number; alt: st
       "Imports LinkedIn job alerts from Gmail, reading only those emails and never sending anything",
       "Entry-level and junior searches show only early-career roles, plus a separate list of roles one step up",
     ],
-    img: "/work/matchlio/s-find.webp",
+    clip: "find",
     h: 875,
-    alt: "Find jobs: resume and portfolio on the left; 40 openings ranked on the right, each a card with its fit percentage, why you qualify and a Full analysis button.",
+    alt: "Animation: clicking Find my matches fills the right column with 40 openings, ranked by fit, each with a percentage and a Why you qualify line.",
   },
   {
     name: "Check a job",
@@ -58,9 +59,9 @@ const screens: { name: string; points: string[]; img: string; h: number; alt: st
       "See your best 2–3 projects for this role",
       "Get resume edits, never invented experience",
     ],
-    img: "/work/matchlio/s-check.webp",
+    clip: "check",
     h: 875,
-    alt: "Analyze a job: a Greenhouse posting link and the pasted Betterment job description, ready to analyse.",
+    alt: "Animation: a Greenhouse link and the Betterment job description are pasted in, Analyze match is clicked, and the analysis opens on 72 out of 100.",
   },
   {
     name: "Profile",
@@ -70,9 +71,9 @@ const screens: { name: string; points: string[]; img: string; h: number; alt: st
       "Anything not found word for word is flagged “check”",
       "Edit or remove anything that’s wrong",
     ],
-    img: "/work/matchlio/s-profile.webp",
+    clip: "profile",
     h: 875,
-    alt: "Profile: a drop zone for files, the three sources read (resume and two case studies), and the portfolio projects pulled from them.",
+    alt: "Animation: scrolling through Profile, from the files added and the sources read to the projects, experience and skills pulled from them.",
   },
   {
     name: "Portfolio review",
@@ -82,9 +83,9 @@ const screens: { name: string; points: string[]; img: string; h: number; alt: st
       "What works, what doesn’t, and what to fix first",
       "A score out of 100 across 7 weighted criteria",
     ],
-    img: "/work/matchlio/s-review.webp",
+    clip: "review",
     h: 875,
-    alt: "Portfolio review results: a 76 out of 100 score ring, an overall assessment, and the category breakdown starting with case study storytelling.",
+    alt: "Animation: a portfolio address is typed in, the review runs through its stages, and the result opens on 76 out of 100 with a category breakdown.",
   },
   {
     name: "My jobs",
@@ -93,9 +94,9 @@ const screens: { name: string; points: string[]; img: string; h: number; alt: st
       "Change the stage as you apply",
       "Kept with your profile",
     ],
-    img: "/work/matchlio/s-myjobs.webp",
+    clip: "myjobs",
     h: 797,
-    alt: "My jobs board with four columns: Saved, Applied, Offer and Rejected, each job card showing its fit percentage and a reason.",
+    alt: "Animation: on the My jobs board, two saved jobs move to Applied and one then moves to Offer.",
   },
 ];
 
@@ -172,7 +173,13 @@ export default function Matchlio() {
                     </ul>
                   </figcaption>
                   <div className="shot">
-                    <img src={x.img} alt={x.alt} width={1400} height={x.h} loading="lazy" />
+                    <AutoVideo
+                      src={`/work/matchlio/clips/${x.clip}.mp4`}
+                      poster={`/work/matchlio/clips/${x.clip}.webp`}
+                      label={x.alt}
+                      width={1440}
+                      height={900}
+                    />
                   </div>
                 </figure>
               ))}
