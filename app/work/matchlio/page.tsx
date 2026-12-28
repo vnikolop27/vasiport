@@ -41,11 +41,9 @@ const screens: { name: string; points: string[]; clip: string; h: number; alt: s
   {
     name: "Find jobs that fit your work",
     points: [
-      "Upload your resume and portfolio once",
       "Finds live openings on startup boards, big-company careers sites and about 11,000 employers’ careers pages, and ranks each by how well your experience fits, with the reason",
-      "Reads the case studies on your portfolio site; Behance, Notion or Figma sites can be uploaded as PDFs",
-      "Imports LinkedIn job alerts from Gmail, reading only those emails and never sending anything",
-      "Entry-level and junior searches show only early-career roles, plus a separate list of roles one step up",
+      "Reads the case studies on your portfolio site, not just your resume",
+      "Imports your LinkedIn job alerts from Gmail",
     ],
     clip: "find",
     h: 875,
@@ -54,10 +52,9 @@ const screens: { name: string; points: string[]; clip: string; h: number; alt: s
   {
     name: "Check a job",
     points: [
-      "Paste a posting or its link",
-      "Get a weighted match score with verified evidence",
-      "See your best 2–3 projects for this role",
-      "Get resume edits, never invented experience",
+      "Paste a posting or its link and get a match score, with the evidence behind it",
+      "Shows your best 2–3 projects for this role",
+      "Suggests resume edits, never invented experience",
     ],
     clip: "check",
     h: 875,
@@ -69,7 +66,6 @@ const screens: { name: string; points: string[]; clip: string; h: number; alt: s
       "Built only from the documents you add",
       "Every item links back to the line it was read from",
       "Anything not found word for word is flagged “check”",
-      "Edit or remove anything that’s wrong",
     ],
     clip: "profile",
     h: 875,
@@ -78,8 +74,7 @@ const screens: { name: string; points: string[]; clip: string; h: number; alt: s
   {
     name: "Portfolio review",
     points: [
-      "Feedback from a hiring manager’s point of view",
-      "What a recruiter sees in the first 10 seconds",
+      "What a recruiter sees in the first 10 seconds, from a hiring manager’s point of view",
       "What works, what doesn’t, and what to fix first",
       "A score out of 100 across 7 weighted criteria",
     ],
@@ -92,7 +87,6 @@ const screens: { name: string; points: string[]; clip: string; h: number; alt: s
     points: [
       "Every job you saved or analysed, by stage: Saved, Applied, Offer, Rejected",
       "Change the stage as you apply",
-      "Kept with your profile",
     ],
     clip: "myjobs",
     h: 797,
