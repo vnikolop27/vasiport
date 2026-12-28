@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
+import Callouts from "@/components/Callouts";
 
 export const metadata: Metadata = {
   title: "Matchlio",
@@ -10,13 +11,13 @@ export const metadata: Metadata = {
     "An AI job-matching tool that scores every opening against a real resume and portfolio, and shows the evidence behind each score.",
 };
 
-// Numbered pins on the requirements screen (x, y in % of the image).
-const pins = [
-  { x: 2.8, y: 18.1, text: "The posting asks for 3+ years and your resume shows about 1. Matchlio doesn’t round that up: it marks it as a gap." },
-  { x: 2.8, y: 29.5, text: "A requirement only counts as met when there’s proof from your own work. If the AI marks something as met but shows no proof, the app changes it back to a gap." },
-  { x: 2.8, y: 41.6, text: "This is the proof: a sentence copied from your Hellas Direct case study, so you can read it yourself instead of trusting a score." },
-  { x: 2.8, y: 51, text: "AI can misremember or reword a sentence. So Matchlio searches your actual file for it. “Found in source” means you really wrote it; if it isn’t there, it says “check”." },
-  { x: 2.8, y: 75.1, text: "Experience from a nearby area still counts, but it’s labeled transferable, not a full match." },
+// Callouts on the requirements screen: x, y = the point on the image (in %), text = the note.
+const callouts = [
+  { x: 98.2, y: 18.1, text: "The posting asks for 3+ years and your resume shows about 1. Matchlio doesn’t round that up: it marks it as a gap." },
+  { x: 98.2, y: 29.5, text: "A requirement only counts as met when there’s proof from your own work. If the AI marks something as met but shows no proof, the app changes it back to a gap." },
+  { x: 58.5, y: 41.6, text: "This is the proof: a sentence copied from your Hellas Direct case study, so you can read it yourself instead of trusting a score." },
+  { x: 28.6, y: 49.6, text: "AI can misremember or reword a sentence. So Matchlio searches your actual file for it. “Found in source” means you really wrote it; if it isn’t there, it says “check”." },
+  { x: 98.2, y: 75, text: "Experience from a nearby area still counts, but it’s labeled transferable, not a full match." },
 ];
 
 const decisions = [
@@ -190,33 +191,14 @@ export default function Matchlio() {
             </p>
           </div>
           <div className="wide">
-            <figure className="pins">
-              <div className="pins-img shot">
-                <img
-                  src="/work/matchlio/requirements.webp"
-                  alt="Full analysis requirements for a Betterment Product Designer role: 3+ years marked Potential gap, the portfolio requirement marked Verified match with two quoted lines found in the source, and AI tools marked Transferable match."
-                  width={1406}
-                  height={1026}
-                  loading="lazy"
-                />
-                {pins.map((p, i) => (
-                  <span key={i} className="pin" style={{ left: `${p.x}%`, top: `${p.y}%` }} aria-hidden="true">
-                    {i + 1}
-                  </span>
-                ))}
-              </div>
-              <figcaption>
-                <p className="mono">Full analysis · requirements</p>
-                <ol className="pins-list">
-                  {pins.map((p, i) => (
-                    <li key={i}>
-                      <span className="pin pin-static">{i + 1}</span>
-                      <span>{p.text}</span>
-                    </li>
-                  ))}
-                </ol>
-              </figcaption>
-            </figure>
+            <Callouts
+              src="/work/matchlio/requirements.webp"
+              alt="Full analysis requirements for a Betterment Product Designer role: 3+ years marked Potential gap, the portfolio requirement marked Verified match with two quoted lines found in the source, and AI tools marked Transferable match."
+              width={1406}
+              height={1026}
+              label="Full analysis · requirements"
+              notes={callouts}
+            />
           </div>
         </section>
 
@@ -271,20 +253,6 @@ export default function Matchlio() {
                   portfolio site, imports LinkedIn job alerts from Gmail, and checks each case study for a clear
                   problem, role, research, process and result.
                 </p>
-                <div className="mid-versions">
-                  <figure>
-                    <div className="shot">
-                      <img src="/work/matchlio/v1.webp" alt="Version 1: '23 openings, ranked for you' with category bars under each job." width={1000} height={634} loading="lazy" />
-                    </div>
-                    <figcaption className="mono">v1 · Nov</figcaption>
-                  </figure>
-                  <figure>
-                    <div className="shot">
-                      <img src="/work/matchlio/dashboard.webp" alt="Current dashboard: best live match 76%, top matches with Analyse buttons, next steps and profile strength." width={1400} height={861} loading="lazy" />
-                    </div>
-                    <figcaption className="mono">v3 · Matchlio dashboard, Dec</figcaption>
-                  </figure>
-                </div>
               </li>
             </ol>
           </div>
@@ -335,17 +303,6 @@ export default function Matchlio() {
                   <p>{d.d}</p>
                 </div>
               ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="row">
-          <p className="mono">Outcome</p>
-          <div className="body">
-            <h2>Where it stands</h2>
-            <div className="stats3" style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
-              <div><b>~300k</b><span>Open listings in the job index, from about 11,000 employers’ careers pages.</span></div>
-              <div><b>0</b><span>AI requests to search and score a list. AI is saved for the one job you open.</span></div>
             </div>
           </div>
         </section>

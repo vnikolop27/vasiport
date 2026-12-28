@@ -57,7 +57,7 @@ export const projects: Project[] = [
     slug: "matchlio",
     title: "Matchlio",
     subtitle: "An AI job-matching tool that shows the evidence behind every score",
-    tags: ["Product design", "AI agent", "Job matching"],
+    tags: ["Product Design", "AI"],
     href: "/work/matchlio",
     frame: { left: "25.26%", top: "35.41%", src: "/work/thumbs/matchwise-ui.webp" },
     tint: "#304ac7",
