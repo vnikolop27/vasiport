@@ -86,7 +86,7 @@ const screens: { name: string; points: string[]; clip: string; h: number; alt: s
     name: "My jobs",
     points: [
       "Every job you saved or analysed, by stage: Saved, Applied, Offer, Rejected",
-      "Change the stage as you apply",
+      "Moves a job to Applied on its own when you apply, from the confirmation email or the browser extension",
     ],
     clip: "myjobs",
     h: 797,
