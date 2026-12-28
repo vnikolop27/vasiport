@@ -21,8 +21,8 @@ const pins = [
 
 const decisions = [
   {
-    t: "One score, not two",
-    d: "A gray “quick fit” that turned blue once a job was analyzed read as two different grades. Now every job is scored up front by a free built-in scorer, and Full analysis goes deeper on the one you pick.",
+    t: "It knows when you applied",
+    d: "Indeed asks “Did you apply?” when you come back. Matchlio doesn’t ask. It reads the confirmation emails application systems send, and an optional browser extension notices when you press Submit, so the job moves to Applied with the real date. It only marks jobs you found in Matchlio, and reads only confirmation emails.",
   },
   {
     t: "A summary first, details on demand",
@@ -228,7 +228,7 @@ export default function Matchlio() {
               <li>
                 <div className="step-head">
                   <span className="mono">01</span>
-                  <h3>Matchwise: a standalone web app.</h3>
+                  <h3>A standalone web app.</h3>
                 </div>
                 <p>
                   A Next.js app on Vercel with a handful of job sources. It proved the idea, but searches stalled and
@@ -257,7 +257,7 @@ export default function Matchlio() {
                   <span className="arch-arrow" aria-hidden="true">→</span>
                   <div className="arch-box arch-src">
                     <span className="mono">16 sources</span>
-                    <b>Startup &amp; remote boards · Google, Apple, Amazon · 116 Workday employers · a daily index of ~12,000 employers</b>
+                    <b>Startup &amp; remote boards · Google, Apple, Amazon · 116 Workday employers · a daily index of ~11,000 employers</b>
                   </div>
                 </div>
               </li>
@@ -269,14 +269,14 @@ export default function Matchlio() {
                 <p>
                   Renamed, with a built-in scorer that rates every job without an AI request. It also reads your
                   portfolio site, imports LinkedIn job alerts from Gmail, and checks each case study for a clear
-                  problem, role, process and result.
+                  problem, role, research, process and result.
                 </p>
                 <div className="mid-versions">
                   <figure>
                     <div className="shot">
                       <img src="/work/matchlio/v1.webp" alt="Version 1: '23 openings, ranked for you' with category bars under each job." width={1000} height={634} loading="lazy" />
                     </div>
-                    <figcaption className="mono">v1 · Matchwise, Nov</figcaption>
+                    <figcaption className="mono">v1 · Nov</figcaption>
                   </figure>
                   <figure>
                     <div className="shot">
@@ -344,7 +344,7 @@ export default function Matchlio() {
           <div className="body">
             <h2>Where it stands</h2>
             <div className="stats3">
-              <div><b>16</b><span>Job sources searched in one go, from startup boards to big-company careers sites.</span></div>
+              <div><b>13 of 13</b><span>Application confirmations recognised in a real inbox, up from 3 in the first version.</span></div>
               <div><b>~300k</b><span>Open listings in the job index, from about 11,000 employers’ careers pages.</span></div>
               <div><b>0</b><span>AI requests to search and score a list. AI is saved for the one job you open.</span></div>
             </div>
