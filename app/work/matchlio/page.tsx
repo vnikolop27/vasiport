@@ -42,7 +42,7 @@ const screens: { name: string; points: string[]; clip: string; h: number; alt: s
     name: "Find jobs that fit your work",
     points: [
       "Upload your resume and portfolio once",
-      "Finds live openings across 16 job sources and ranks each by how well your experience fits, with the reason",
+      "Finds live openings on startup boards, big-company careers sites and about 11,000 employers’ careers pages, and ranks each by how well your experience fits, with the reason",
       "Reads the case studies on your portfolio site; Behance, Notion or Figma sites can be uploaded as PDFs",
       "Imports LinkedIn job alerts from Gmail, reading only those emails and never sending anything",
       "Entry-level and junior searches show only early-career roles, plus a separate list of roles one step up",
