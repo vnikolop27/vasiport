@@ -48,7 +48,7 @@ export const projects: Project[] = [
     slug: "zovu",
     title: "ZOVU",
     subtitle: "Untangling navigation for a hospitality platform",
-    tags: ["Product Design", "SaaS", "Mobile commerce"],
+    tags: ["SaaS", "Mobile commerce"],
     inProgress: true,
     tint: "#000000",
     zovuThumb: true,
