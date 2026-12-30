@@ -60,6 +60,6 @@ export const projects: Project[] = [
     tags: ["Product Design", "Design Engineering", "AI", "Job search"],
     href: "/work/matchlio",
     frame: { left: "25.26%", top: "35.41%", src: "/work/thumbs/matchlio-ui.webp" },
-    tint: "#0e27e8",
+    tint: "#e6e9fd",
   },
 ];
